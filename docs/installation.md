@@ -27,7 +27,7 @@ Core pinned versions in [`requirements.txt`](../requirements.txt):
 | Package | Version | Role |
 |---|---|---|
 | `torch` / `torchvision` | `2.8.0` / `0.23.0` (`+cu126`) | Core runtime (use a CUDA-compatible wheel) |
-| `transformers` / `accelerate` | `4.57.3` / `1.14.0` | `Qwen3-VL-8B-Instruct` & `WorldIDE-Qwen3-VL-8B` |
+| `transformers` / `accelerate` | `4.57.3` / `1.14.0` | `Qwen3-VL-8B-Instruct` & `WorldIDE-8B` |
 | `deepspeed` | `0.19.2` | GPU-only ZeRO-3 training (no CPU/NVMe offload) |
 | `flash-attn` | `2.8.3` | Attention backend (use `--attn-implementation sdpa` if unavailable for inference) |
 | `qwen-vl-utils` | `0.0.14` | Qwen3-VL multimodal preprocessing |
@@ -37,20 +37,19 @@ Core pinned versions in [`requirements.txt`](../requirements.txt):
 
 ## Downloading released Hugging Face artifacts
 
-### 1. Released main checkpoint (`WorldIDE-Qwen3-VL-8B`, 17.55 GB)
+### 1. Released main checkpoint (`mis2/WorldIDE-8B`, 17.55 GB)
 
 ```bash
-huggingface-cli download yihsh/WorldIDE-Qwen3-VL-8B \
-  --local-dir ./checkpoints/WorldIDE-Qwen3-VL-8B
+huggingface-cli download mis2/WorldIDE-8B \
+  --local-dir ./checkpoints/WorldIDE-8B
 ```
 
-### 2. Annotations, self-generated synth media & diagnostic inputs (`yihsh/WorldIDE-Annotations`, 6.15 GB)
+### 2. Annotations, self-generated synth media & diagnostic inputs (`mis2/WorldIDE-Annotations`, 6.15 GB)
 
 ```bash
-huggingface-cli download yihsh/WorldIDE-Annotations \
+huggingface-cli download mis2/WorldIDE-Annotations \
   --repo-type dataset \
-  --local-dir ./data \
-  --exclude "code/*"
+  --local-dir ./data
 
 # Verify exact SHA-256 of parquet annotations, weights, and third-party mapping
 python scripts/release/verify_release_integrity.py --require-data

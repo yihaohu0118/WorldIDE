@@ -5,12 +5,11 @@ distinguishability / native PairAcc on 626 fixed history pairs) and **Table 8**
 (task-blind spatial-state recoverability on 14,435 queries across 514 active
 endpoints / 520 validation states) in [arXiv:2611.41228](https://arxiv.org/abs/2611.41228).
 
-> **Download Prerequisite:** Lightweight JSON reports (`REPORT.json`, `DATA_AUDIT.json`) are tracked directly in GitHub. To fetch the full diagnostic tables (`.jsonl`, `.csv`, `.parquet`, and `arkit_diagnostic_frame_mapping.json`) into `data/diagnostics/`, download [`yihsh/WorldIDE-Annotations`](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations):
+> **Download Prerequisite:** Lightweight JSON reports (`REPORT.json`, `DATA_AUDIT.json`) are tracked directly in GitHub. To fetch the full diagnostic tables (`.jsonl`, `.csv`, `.parquet`, and `arkit_diagnostic_frame_mapping.json`) into `data/diagnostics/`, download [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations):
 > ```bash
-> huggingface-cli download yihsh/WorldIDE-Annotations \
+> huggingface-cli download mis2/WorldIDE-Annotations \
 >   --repo-type dataset \
->   --local-dir ./data \
->   --exclude "code/*"
+>   --local-dir ./data
 > ```
 
 ## Contents
@@ -49,7 +48,7 @@ Run from the repository root:
 # Table 6: Native PairAcc evaluation (supports --media-root directly)
 python scripts/eval/run_native_aliasing_eval.py \
   --arm worldide \
-  --model /path/to/WorldIDE-Qwen3-VL-8B \
+  --model /path/to/WorldIDE-8B \
   --cases data/diagnostics/pairacc/native_aliasing_cases.jsonl \
   --media-root ./worldide_media \
   --output ./outputs/pairacc_worldide/predictions/shard0.jsonl \
@@ -62,7 +61,7 @@ python scripts/eval/score_native_aliasing.py \
 # Table 8: Query-independent feature extraction + matched probe training
 python -m worldide.extract_release_state_features \
   --kind geometry \
-  --model /path/to/WorldIDE-Qwen3-VL-8B \
+  --model /path/to/WorldIDE-8B \
   --data data/diagnostics/state_plane \
   --old-media-prefix media/diagnostics/arkit_taskblind_v3/ \
   --new-media-prefix /abs/path/to/worldide_media/media/diagnostics/arkit_taskblind_v3/ \

@@ -130,7 +130,7 @@ def check_data_manifest(require_data: bool = False) -> None:
             )
         print(
             "[PASS] Lightweight data manifests & diagnostic reports verified "
-            "(download yihsh/WorldIDE-Annotations into ./data to also verify parquet/mapping SHA-256)"
+            "(download mis2/WorldIDE-Annotations into ./data to also verify parquet/mapping SHA-256)"
         )
         return
 

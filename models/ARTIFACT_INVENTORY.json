@@ -16,8 +16,8 @@
       "family_loss_mass": {"categorical": "1/12", "metric": "1/3", "trajectory": "1/3", "observer_motion": "1/4"},
       "marker_sha256": "0f1e054316cdbada3e1959e36c354cd03a08ed0ddddda53a2ee42792dc93c8a4",
       "scores": {"ost": 64.55, "ucs": 58.39, "sis": 77.90, "mean": 66.95},
-      "public_hf_status": "private_hf_repo_verified",
-      "public_hf_url": "https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B",
+      "public_hf_status": "public_hf_repo_verified",
+      "public_hf_url": "https://huggingface.co/mis2/WorldIDE-8B",
       "weight_bytes": 17534339488,
       "shard_sha256": {
         "model-00001-of-00004.safetensors": "b165f55181ac16364e343ab2d634b460dd394a1a00fcff67b6240a18788d1b15",

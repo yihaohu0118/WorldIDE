@@ -9,7 +9,7 @@ __pycache__/
 venv/
 
 # Large dataset, mapping, diagnostic, and media artifacts fetched from Hugging Face
-# (yihsh/WorldIDE-Annotations) or materialized locally
+# (mis2/WorldIDE-Annotations) or materialized locally
 data/*.parquet
 data/media_shards/
 data/manifests/*.jsonl.gz

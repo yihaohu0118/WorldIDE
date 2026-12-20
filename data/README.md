@@ -2,17 +2,16 @@
 
 Lightweight manifests, supervision examples, and scene-overlap audits are checked directly into this GitHub directory. The full training annotations (`45,472` rows), paired Joint Control weights, self-generated `synth_floorplan` media shards (`707,977` images, 5.71 GB), complete third-party source/frame mapping (`14,837` rows / `302,279` images), and Table 6 & Table 8 diagnostic tables are hosted on Hugging Face Datasets:
 
-- **Dataset Hub:** [`yihsh/WorldIDE-Annotations`](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations)
+- **Dataset Hub:** [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations)
 
 ## 1. Download Full Dataset Bundle into `./data`
 
 From the repository root:
 
 ```bash
-huggingface-cli download yihsh/WorldIDE-Annotations \
+huggingface-cli download mis2/WorldIDE-Annotations \
   --repo-type dataset \
-  --local-dir ./data \
-  --exclude "code/*"
+  --local-dir ./data
 ```
 
 After downloading, you can verify every parquet/mapping SHA-256 checksum and family loss mass invariant via:

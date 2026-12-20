@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Minimal plug-and-play inference script for WorldIDE-Qwen3-VL-8B (arXiv:2611.41228).
+"""Minimal plug-and-play inference script for WorldIDE-8B (arXiv:2611.41228).
 
 Supports loading directly from a Hugging Face Hub repo ID (e.g.
-``yihsh/WorldIDE-Qwen3-VL-8B``) or a local checkpoint directory, with the
+``mis2/WorldIDE-8B``) or a local checkpoint directory, with the
 paper's exact greedy decoding and visual resolution budget.
 
 Examples:
   python scripts/eval/infer_worldide.py \
-      --model yihsh/WorldIDE-Qwen3-VL-8B \
+      --model mis2/WorldIDE-8B \
       --images frame_00.jpg frame_01.jpg frame_02.jpg \
       --question "After the camera turned right, which side is the sofa on?"
 
   python scripts/eval/infer_worldide.py \
-      --model /path/to/WorldIDE-Qwen3-VL-8B \
+      --model /path/to/WorldIDE-8B \
       --image-dir /path/to/chronological_frames \
       --question "Which object appeared first: the chair or the table?"
 """
@@ -54,8 +54,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--model",
-        default="yihsh/WorldIDE-Qwen3-VL-8B",
-        help="Hugging Face repo ID or local directory for WorldIDE-Qwen3-VL-8B.",
+        default="mis2/WorldIDE-8B",
+        help="Hugging Face repo ID or local directory for WorldIDE-8B.",
     )
     parser.add_argument("--images", nargs="*", type=Path, default=[], help="Ordered visual history frames.")
     parser.add_argument("--image-dir", type=Path, default=None, help="Directory of chronologically ordered frames.")

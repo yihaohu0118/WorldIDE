@@ -11,13 +11,14 @@ tags:
 - relational-supervision
 ---
 
-# WorldIDE-Qwen3-VL-8B
+# WorldIDE-8B
 
-Official model checkpoint for **Supervise Relations, Not Answers: Relational State Identification for Spatial World Models** ([arXiv:2611.41228](https://arxiv.org/abs/2611.41228)).
+Official model checkpoint (`Qwen3-VL-8B-Instruct` backbone) for **Supervise Relations, Not Answers: Relational State Identification for Spatial World Models** ([arXiv:2611.41228](https://arxiv.org/abs/2611.41228)).
 
+- **Project Homepage:** [`yihaohu0118.github.io/WorldIDE`](https://yihaohu0118.github.io/WorldIDE/)
 - **GitHub Code Repository:** [`yihaohu0118/WorldIDE`](https://github.com/yihaohu0118/WorldIDE)
-- **Model Checkpoint:** [`yihsh/WorldIDE-Qwen3-VL-8B`](https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B)
-- **Training Annotations, Synth Media, Diagnostics & Receipts:** [`yihsh/WorldIDE-Annotations`](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations)
+- **Model Checkpoint:** [`mis2/WorldIDE-8B`](https://huggingface.co/mis2/WorldIDE-8B)
+- **Training Annotations, Synth Media & Diagnostics:** [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations)
 - **Paper:** [arXiv:2611.41228](https://arxiv.org/abs/2611.41228)
 
 ---
@@ -39,7 +40,7 @@ import torch
 from PIL import Image
 from transformers import AutoModelForImageTextToText, AutoProcessor
 
-model_id = "yihsh/WorldIDE-Qwen3-VL-8B"
+model_id = "mis2/WorldIDE-8B"
 processor = AutoProcessor.from_pretrained(
     model_id,
     trust_remote_code=True,

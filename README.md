@@ -8,7 +8,7 @@ Yihao Hu<sup>1,2,*</sup>, Pan Wang<sup>1,3,*</sup>, Yitong Lin<sup>1,*</sup>, Xi
 <sup>1</sup>Ant International · <sup>2</sup>Westlake University · <sup>3</sup>University of Science and Technology of China  
 *Equal contribution. †Corresponding authors.*
 
-[**Project Homepage**](https://yihaohu0118.github.io/WorldIDE/) · [**Paper (arXiv:2611.41228)**](https://arxiv.org/abs/2611.41228) · [**Model (`WorldIDE-Qwen3-VL-8B`)**](https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B) · [**Dataset (`WorldIDE-Annotations`)**](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations) · [**Code**](https://github.com/yihaohu0118/WorldIDE)
+[**Project Homepage**](https://yihaohu0118.github.io/WorldIDE/) · [**Paper (arXiv:2611.41228)**](https://arxiv.org/abs/2611.41228) · [**Model (`WorldIDE-8B`)**](https://huggingface.co/mis2/WorldIDE-8B) · [**Dataset (`WorldIDE-Annotations`)**](https://huggingface.co/datasets/mis2/WorldIDE-Annotations) · [**Code**](https://github.com/yihaohu0118/WorldIDE)
 
 [Overview](#overview) · [Quick start](#quick-start) · [Data](docs/data.md) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [Citation](#citation)
 
@@ -108,7 +108,7 @@ python scripts/release/verify_release_integrity.py
 
 ```bash
 python scripts/eval/infer_worldide.py \
-  --model yihsh/WorldIDE-Qwen3-VL-8B \
+  --model mis2/WorldIDE-8B \
   --images frame_00.jpg frame_01.jpg frame_02.jpg \
   --question "After the camera turned right, which side is the sofa on?"
 ```
@@ -119,8 +119,8 @@ For full dataset materialization, SFT training, and benchmark/diagnostic reprodu
 
 | Resource | Access |
 |---|---|
-| Main fine-tuned checkpoint | [`yihsh/WorldIDE-Qwen3-VL-8B`](https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B) (4-shard BF16, 17.55 GB; [Model Card](models/MODEL_CARD.md)) |
-| Annotations, synth media & diagnostics | [`yihsh/WorldIDE-Annotations`](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations) (45,472 rows, 707,977 self-generated images, 14,837 third-party mappings, Table 6/8 inputs; [Data Card](data/README.md)) |
+| Main fine-tuned checkpoint | [`mis2/WorldIDE-8B`](https://huggingface.co/mis2/WorldIDE-8B) (4-shard BF16, 17.55 GB; [Model Card](models/MODEL_CARD.md)) |
+| Annotations, synth media & diagnostics | [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations) (45,472 rows, 707,977 self-generated images, 14,837 third-party mappings, Table 6/8 inputs; [Data Card](data/README.md)) |
 | Archived control & ablation checkpoints | [`HU22333/arr-spatial-dev2-archive`](https://huggingface.co/buckets/HU22333/arr-spatial-dev2-archive) (`chrono_source35`, `w/o categorical`, `w/o observer motion`; SHA-256 inventory in [`models/ARTIFACT_INVENTORY.json`](models/ARTIFACT_INVENTORY.json)) |
 | Official base initialization | [`Qwen/Qwen3-VL-8B-Instruct`](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) |
 | Upstream training sources | [ARKitScenes](https://github.com/apple/ARKitScenes), [ScanNet](http://www.scan-net.org/), [VLM-3R-DATA](https://huggingface.co/datasets/Journey9ni/VLM-3R-DATA), [`rbler/OST-Bench`](https://huggingface.co/datasets/rbler/OST-Bench), [`choucsan/SIS-Motion-54K`](https://huggingface.co/datasets/choucsan/SIS-Motion-54K) |

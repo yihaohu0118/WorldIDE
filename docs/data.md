@@ -1,6 +1,6 @@
 # Data preparation
 
-WorldIDE trains on **45,472** source-verifiable examples (`1,481,731` image references across `1,010,256` unique frames) spanning four complementary relation families. All annotations, self-generated synthetic media shards, third-party source/frame mappings, and diagnostic inputs are hosted on Hugging Face at [`yihsh/WorldIDE-Annotations`](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations).
+WorldIDE trains on **45,472** source-verifiable examples (`1,481,731` image references across `1,010,256` unique frames) spanning four complementary relation families. All annotations, self-generated synthetic media shards, third-party source/frame mappings, and diagnostic inputs are hosted on Hugging Face at [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations).
 
 Lightweight manifests, supervision examples, and overlap audits are tracked directly under [`data/`](../data/README.md).
 
@@ -18,10 +18,9 @@ Lightweight manifests, supervision examples, and overlap audits are tracked dire
 ## Step 1: Download the HF data bundle
 
 ```bash
-huggingface-cli download yihsh/WorldIDE-Annotations \
+huggingface-cli download mis2/WorldIDE-Annotations \
   --repo-type dataset \
-  --local-dir ./data \
-  --exclude "code/*"
+  --local-dir ./data
 
 python scripts/release/verify_release_integrity.py --require-data
 ```

@@ -5,15 +5,15 @@
 # This script prints the commands and does NOT execute automatically.
 #
 # Required environment variables:
-#   HF_NAMESPACE      e.g. "yihsh"
+#   HF_NAMESPACE      e.g. "mis2"
 #   HF_TOKEN          Hugging Face write token (or run `huggingface-cli login`)
 
 set -euo pipefail
 
-: "${HF_NAMESPACE:?Set HF_NAMESPACE (e.g. export HF_NAMESPACE=yihsh)}"
+: "${HF_NAMESPACE:?Set HF_NAMESPACE (e.g. export HF_NAMESPACE=mis2)}"
 
-echo "=== 1. Model repository (${HF_NAMESPACE}/WorldIDE-Qwen3-VL-8B) ==="
-echo "huggingface-cli repo create ${HF_NAMESPACE}/WorldIDE-Qwen3-VL-8B --type model --private --yes"
+echo "=== 1. Model repository (${HF_NAMESPACE}/WorldIDE-8B) ==="
+echo "huggingface-cli repo create ${HF_NAMESPACE}/WorldIDE-8B --type model --yes"
 echo "# Upload checkpoint weights + models/MODEL_CARD.md (as README.md) + LICENSE + LEGAL.md + CITATION.cff + models/ARTIFACT_INVENTORY.json"
 
 echo ""

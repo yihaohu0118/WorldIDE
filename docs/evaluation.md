@@ -1,6 +1,6 @@
 # Evaluation & Diagnostics
 
-All evaluators accept standard Hugging Face checkpoint directories directly (e.g., `./checkpoints/WorldIDE-Qwen3-VL-8B` or `yihsh/WorldIDE-Qwen3-VL-8B`; no internal marker file is required). All benchmark runs use **greedy decoding** and complete official test populations.
+All evaluators accept standard Hugging Face checkpoint directories directly (e.g., `./checkpoints/WorldIDE-8B` or `mis2/WorldIDE-8B`; no internal marker file is required). All benchmark runs use **greedy decoding** and complete official test populations.
 
 Frozen JSON/CSV receipts backing Tables 1–8 of `arXiv:2611.41228` are provided in [`receipts/README.md`](../receipts/README.md).
 
@@ -8,7 +8,7 @@ Frozen JSON/CSV receipts backing Tables 1–8 of `arXiv:2611.41228` are provided
 
 ```bash
 python scripts/eval/infer_worldide.py \
-  --model yihsh/WorldIDE-Qwen3-VL-8B \
+  --model mis2/WorldIDE-8B \
   --images frame_00.jpg frame_01.jpg frame_02.jpg \
   --question "After the camera turned right, which side is the sofa on?"
 ```
@@ -25,7 +25,7 @@ Pass `--image-dir /path/to/frames` for a directory of chronologically ordered fr
 
 ```bash
 python -m worldide.run_ost_hf_eval \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --annotation /path/to/OST-Bench/OST_bench.json \
   --image-root /path/to/OST-Bench \
   --output ./outputs/ost_worldide/predictions \
@@ -50,7 +50,7 @@ python -m worldide.cache_ucs_frames \
   --cache-dir ./ucs_work/cache
 
 python -m worldide.run_ucs_hf_eval \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --questions ./ucs_work/questions.jsonl \
   --cache-dir ./ucs_work/cache \
   --output ./outputs/ucs_worldide/preds \
@@ -79,7 +79,7 @@ python scripts/eval/sis_bench.py prepare \
 
 # 2. Direct evaluation + official scoring
 python scripts/eval/run_sis_complete.py \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --cache ./sis_cache \
   --code /path/to/Self-in-Space \
   --evaluator scripts/eval/sis_bench.py \
@@ -89,14 +89,14 @@ python scripts/eval/run_sis_complete.py \
 
 # 3. Table 7a: Shared-prefix state reuse (1,601 encodes vs. 4,856; -67.03%, 0.00 accuracy drop)
 python scripts/eval/evaluate_sis_shared_prefix.py \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --cache ./sis_cache \
   --output ./outputs/sis_shared/s0 \
   --shard-index 0 --shard-count 1
 
 # 4. Table 7b: Wrong-video source substitution (answer-blind cyclic derangement; -25.74 pp)
 python scripts/eval/evaluate_sis_deranged_prefix.py \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --cache ./sis_cache \
   --output ./outputs/sis_deranged/s0 \
   --shard-index 0 --shard-count 1
@@ -104,14 +104,14 @@ python scripts/eval/evaluate_sis_deranged_prefix.py \
 
 ## Representation diagnostics (Tables 6 & 8)
 
-Download the sanitized diagnostic inputs into `data/diagnostics/` from `yihsh/WorldIDE-Annotations` and reconstruct the `130` ARKitScenes diagnostic captures following [`data/diagnostics/README.md`](../data/diagnostics/README.md).
+Download the sanitized diagnostic inputs into `data/diagnostics/` from `mis2/WorldIDE-Annotations` and reconstruct the `130` ARKitScenes diagnostic captures following [`data/diagnostics/README.md`](../data/diagnostics/README.md).
 
 ### Table 6: Cross-operation distinguishability (Native PairAcc, 626 pairs)
 
 ```bash
 python scripts/eval/run_native_aliasing_eval.py \
   --arm worldide \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --cases data/diagnostics/pairacc/native_aliasing_cases.jsonl \
   --media-root ./worldide_media \
   --output ./outputs/pairacc_worldide/predictions/shard0.jsonl \
@@ -127,7 +127,7 @@ python scripts/eval/score_native_aliasing.py \
 ```bash
 python -m worldide.extract_release_state_features \
   --kind geometry \
-  --model ./checkpoints/WorldIDE-Qwen3-VL-8B \
+  --model ./checkpoints/WorldIDE-8B \
   --data data/diagnostics/state_plane \
   --old-media-prefix media/diagnostics/arkit_taskblind_v3/ \
   --new-media-prefix /abs/path/to/worldide_media/media/diagnostics/arkit_taskblind_v3/ \

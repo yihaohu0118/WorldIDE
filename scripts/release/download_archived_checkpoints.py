@@ -2,7 +2,7 @@
 """Download and SHA-256 verify archived WorldIDE control/ablation checkpoints.
 
 The primary WorldIDE checkpoint is hosted directly as a standard Hugging Face
-model repo (``yihsh/WorldIDE-Qwen3-VL-8B``). The matched Joint Control and
+model repo (``mis2/WorldIDE-8B``). The matched Joint Control and
 archived family ablations are hosted in the public Hugging Face Storage Bucket
 ``HU22333/arr-spatial-dev2-archive`` and indexed in ``models/ARTIFACT_INVENTORY.json``.
 

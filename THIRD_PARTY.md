@@ -10,7 +10,7 @@ Third-party pretrained weights, raw source datasets, and upstream benchmark eval
 
 ## Upstream training media sources
 
-WorldIDE's `14,837` third-party training rows (`302,279` unique images) are mapped 1-to-1 by plaintext scene/video ID and frame index in `manifests/third_party_source_mapping.jsonl.gz` on [`yihsh/WorldIDE-Annotations`](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations) and reconstructed locally via `scripts/data/reconstruct_third_party_media.py`:
+WorldIDE's `14,837` third-party training rows (`302,279` unique images) are mapped 1-to-1 by plaintext scene/video ID and frame index in `manifests/third_party_source_mapping.jsonl.gz` on [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations) and reconstructed locally via `scripts/data/reconstruct_third_party_media.py`:
 
 - **ARKitScenes** — [apple/ARKitScenes](https://github.com/apple/ARKitScenes) (`945` camera-rotation rows + `130` diagnostic probe captures).
 - **ScanNet** — [scan-net.org](http://www.scan-net.org/) & **VLM-3R-DATA** — [Journey9ni/VLM-3R-DATA](https://huggingface.co/datasets/Journey9ni/VLM-3R-DATA) (`1,600` camera-displacement and absolute-distance rows).
