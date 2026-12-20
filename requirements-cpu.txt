@@ -1,0 +1,11 @@
+# Data construction, audits, compiler scoring, and video decoding.
+numpy==2.2.6
+Pillow==12.2.0
+pandas==3.0.3
+pyarrow==25.0.0
+opencv-python-headless==5.0.0.93
+av==18.0.0
+decord==0.6.0
+huggingface-hub==0.36.2
+protobuf==5.29.5
+google-crc32c==1.7.1

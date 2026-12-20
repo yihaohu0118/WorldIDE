@@ -1,0 +1,59 @@
+{
+  "format": "arr_spatial.worldide_joint_primary_result.v2",
+  "status": "complete",
+  "scientific_question_ids": [
+    "SQ1",
+    "SQ2",
+    "SQ3",
+    "SQ4"
+  ],
+  "checkpoint": "protected_native_mass_retry4_import_20261008/final_model",
+  "materialization_marker_sha256": "0f1e054316cdbada3e1959e36c354cd03a08ed0ddddda53a2ee42792dc93c8a4",
+  "training": {
+    "rows": 45472,
+    "initialization": "official Qwen3-VL-8B base",
+    "epochs": 1,
+    "loss_mass_fraction": {
+      "categorical": 0.08333333333333333,
+      "metric": 0.3333333333333333,
+      "trajectory": 0.3333333333333333,
+      "source_motion": 0.25
+    },
+    "benchmark_labels_predictions_or_scores_used": false
+  },
+  "complete_benchmarks": {
+    "ost": {
+      "overall_percent": 64.55182871978297,
+      "scored_items": 9528,
+      "scenes": 1386
+    },
+    "ucs": {
+      "overall_percent": 58.3929011584915,
+      "correct": 4738,
+      "questions": 8114
+    },
+    "sis": {
+      "overall_percent": 77.90362438220758,
+      "correct": 3783,
+      "questions": 4856,
+      "videos": 1601,
+      "literal_train_test_video_overlap": 0
+    }
+  },
+  "three_benchmark_mean_percent": 66.94945142016068,
+  "shared_state": {
+    "benchmark": "SIS-Bench",
+    "direct_percent": 77.90362438220758,
+    "shared_prefix_percent": 77.90362438220758,
+    "wrong_video_state_percent": 52.16227347611203,
+    "wrong_state_drop_points": 25.741350906095548,
+    "videos": 1601,
+    "questions": 4856,
+    "direct_visual_prefix_encodes": 4856,
+    "shared_visual_prefix_encodes": 1601,
+    "prefix_encode_reduction_percent": 67.03047775947282,
+    "mapping": "fixed cyclic next-video derangement",
+    "question_checkpoint_decoding_parser_and_scorer_fixed": true
+  },
+  "decision": "promote_as_current_joint_leader"
+}

@@ -1,0 +1,81 @@
+{
+  "paper": "arXiv:2611.41228",
+  "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+  "base_model": {
+    "name": "Qwen/Qwen3-VL-8B-Instruct",
+    "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+    "weight_index_sha256": "520b2e05079402e9468a8701d03d1154d14b2599593afb6effa7fb60c1bff070",
+    "tokenizer_sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+  },
+  "trainer": {
+    "script": "scripts/train_qwen3vl_sft.py",
+    "sha256": "31eefd0fb9567ac806c054ba81b3d6137a1e71f4514504f7949e2c4705d1c9ef",
+    "deepspeed_config": "configs/deepspeed_zero3_sft.json",
+    "deepspeed_sha256": "f9b478eb9416d04d507f6444ad91b9d8a955c3efbb0e9ff6a3abb7fb4b42dac6"
+  },
+  "training": {
+    "rows": 45472,
+    "epochs": 1,
+    "optimizer_updates": 1421,
+    "world_size": 8,
+    "global_batch_size": 32,
+    "per_device_batch_size": 4,
+    "gradient_accumulation_steps": 1,
+    "seed": 509,
+    "learning_rate": 2e-6,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.03,
+    "weight_decay": 0.01,
+    "max_length": 32768,
+    "max_pixels": 200704,
+    "precision": "bfloat16",
+    "attn_implementation": "flash_attention_2",
+    "gradient_checkpointing": true,
+    "media_homogeneous_batches": true,
+    "sample_normalized_loss": true,
+    "zero_stage": 3,
+    "parameter_offload": "none",
+    "optimizer_offload": "none"
+  },
+  "family_allocations": {
+    "worldide": {
+      "categorical": 0.08333333333333333,
+      "metric": 0.3333333333333333,
+      "trajectory": 0.3333333333333333,
+      "observer_motion": 0.25
+    },
+    "joint_control": {
+      "categorical": 0.21666666666666666,
+      "metric": 0.21666666666666666,
+      "trajectory": 0.21666666666666666,
+      "observer_motion": 0.35
+    }
+  },
+  "benchmarks": {
+    "ost_bench": {
+      "scenes": 1386,
+      "turns": 10165,
+      "scored_items": 9528,
+      "decoding": "greedy",
+      "max_new_tokens": 96,
+      "max_length": 32768
+    },
+    "ucs_bench": {
+      "questions": 8114,
+      "videos": 532,
+      "frames": 128,
+      "decoding": "greedy",
+      "max_new_tokens": 8,
+      "max_length": 65536
+    },
+    "sis_bench": {
+      "questions": 4856,
+      "videos": 1601,
+      "images_per_video": 32,
+      "decoding": "greedy",
+      "max_new_tokens": 128,
+      "min_pixels": 200704,
+      "max_pixels": 401408
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "cases": 1252,
+  "cases_sha256": "5d63df0ff52f73e8f2b46e6253a8b5e5bfbf65af7b08c96b70cdf8c717c6649e",
+  "format": "worldide.native_aliasing_pairacc_inputs.v1",
+  "pairs": 626,
+  "paper": "arXiv:2611.41228",
+  "portable_media_prefix": "media/diagnostics/arkit_taskblind_v3/",
+  "privacy_audit": {
+    "private_strings": 0
+  },
+  "unique_images": 4096
+}

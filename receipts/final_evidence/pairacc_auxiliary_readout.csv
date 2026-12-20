@@ -1,0 +1,25 @@
+interface,model,relation_group,pairs,single_history_accuracy,pair_accuracy,ci95_low,ci95_high,cluster_unit,analysis_status,model_a,model_b,difference_a_minus_b
+separately_fitted_taskblind_probe,official_base,pooled,626,44.808306709265175,15.814696485623003,10.961103564216268,21.032503717111638,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,joint,pooled,626,44.88817891373802,13.099041533546327,9.046052631578947,17.701249653515653,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,worldide,pooled,626,45.44728434504792,13.738019169329075,9.38887522366752,18.5535866054734,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,,pooled,626,,,-8.219290735400143,2.6755852842809364,visit,exploratory post-hoc analysis,joint,official_base,-2.715654952076676
+separately_fitted_taskblind_probe,,pooled,626,,,-7.82480269746332,3.7500509787928213,visit,exploratory post-hoc analysis,worldide,official_base,-2.076677316293928
+separately_fitted_taskblind_probe,,pooled,626,,,-4.205645283247134,5.414409026717001,visit,exploratory post-hoc analysis,worldide,joint,0.6389776357827479
+separately_fitted_taskblind_probe,official_base,same_sector_different_threshold_answer,106,53.30188679245283,15.09433962264151,4.716703662597115,28.682708871662353,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,joint,same_sector_different_threshold_answer,106,52.358490566037744,12.264150943396226,3.2967032967032965,23.88140817650875,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,worldide,same_sector_different_threshold_answer,106,52.83018867924528,10.377358490566039,1.1904761904761905,21.875,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,,same_sector_different_threshold_answer,106,,,-15.703175782338194,8.771929824561404,visit,exploratory post-hoc analysis,joint,official_base,-2.8301886792452837
+separately_fitted_taskblind_probe,,same_sector_different_threshold_answer,106,,,-18.9876582278481,7.207207207207207,visit,exploratory post-hoc analysis,worldide,official_base,-4.716981132075471
+separately_fitted_taskblind_probe,,same_sector_different_threshold_answer,106,,,-16.51458649594086,11.881188118811881,visit,exploratory post-hoc analysis,worldide,joint,-1.8867924528301874
+separately_fitted_taskblind_probe,official_base,same_sector_distance_different_first_seen,137,53.64963503649635,20.437956204379564,7.352941176470588,36.73512994941566,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,joint,same_sector_distance_different_first_seen,137,51.45985401459854,15.328467153284672,6.1946902654867255,27.586850231600607,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,worldide,same_sector_distance_different_first_seen,137,53.649635036496356,18.97810218978102,8.942975882272789,31.481846019247588,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,,same_sector_distance_different_first_seen,137,,,-20.833333333333332,9.590055809233876,visit,exploratory post-hoc analysis,joint,official_base,-5.109489051094892
+separately_fitted_taskblind_probe,,same_sector_distance_different_first_seen,137,,,-18.248320009268916,14.483008495752122,visit,exploratory post-hoc analysis,worldide,official_base,-1.4598540145985446
+separately_fitted_taskblind_probe,,same_sector_distance_different_first_seen,137,,,-8.72496537764994,17.054736245036864,visit,exploratory post-hoc analysis,worldide,joint,3.6496350364963472
+separately_fitted_taskblind_probe,official_base,same_threshold_answer_different_sector,383,39.295039164490866,14.360313315926893,8.542381022760862,20.816982668899033,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,joint,same_threshold_answer_different_sector,383,40.469973890339425,12.532637075718014,7.162534435261708,19.002375296912113,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,worldide,same_threshold_answer_different_sector,383,40.469973890339425,12.793733681462141,7.4561121634420235,19.27129600253806,visit,exploratory post-hoc analysis,,,
+separately_fitted_taskblind_probe,,same_threshold_answer_different_sector,383,,,-8.589132842301403,5.185185185185185,visit,exploratory post-hoc analysis,joint,official_base,-1.8276762402088789
+separately_fitted_taskblind_probe,,same_threshold_answer_different_sector,383,,,-8.704134366925063,6.111145069274654,visit,exploratory post-hoc analysis,worldide,official_base,-1.5665796344647518
+separately_fitted_taskblind_probe,,same_threshold_answer_different_sector,383,,,-5.804749340369392,6.562111479486109,visit,exploratory post-hoc analysis,worldide,joint,0.2610966057441271

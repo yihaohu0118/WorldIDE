@@ -1,0 +1,340 @@
+{
+  "components": {
+    "long_context_direct_answer": {
+      "endpoints": 9000,
+      "family_count_distribution": {
+        "1": 9000
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 9000
+      },
+      "rows": 9000,
+      "supervised_targets": 9000
+    },
+    "official_ost_train_multiturn_scene": {
+      "endpoints": 45006,
+      "family_count_distribution": {
+        "1": 45006
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 45006
+      },
+      "rows": 6381,
+      "supervised_targets": 45006
+    },
+    "pure_vlm_main_evidence_context": {
+      "endpoints": 9000,
+      "family_count_distribution": {
+        "1": 9000
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 9000
+      },
+      "rows": 9000,
+      "supervised_targets": 9000
+    },
+    "pure_vlm_main_evidence_dense": {
+      "endpoints": 9000,
+      "family_count_distribution": {
+        "1": 9000
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 9000
+      },
+      "rows": 9000,
+      "supervised_targets": 9000
+    },
+    "sis_author_mc": {
+      "endpoints": 2000,
+      "family_count_distribution": {
+        "1": 2000
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 659,
+      "multi_request_percent": 32.95,
+      "request_count_distribution": {
+        "1": 1341,
+        "2": 153,
+        "3": 98,
+        "4": 217,
+        "5": 44,
+        "6": 147
+      },
+      "rows": 3911,
+      "supervised_targets": 3911
+    },
+    "sis_author_motion_intention": {
+      "endpoints": 2000,
+      "family_count_distribution": {
+        "1": 2000
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 2000
+      },
+      "rows": 2000,
+      "supervised_targets": 2000
+    },
+    "source_corrected_camera_geometry_camera_displacement": {
+      "endpoints": 799,
+      "family_count_distribution": {
+        "1": 799
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 1,
+      "multi_request_percent": 0.1251564455569462,
+      "request_count_distribution": {
+        "1": 798,
+        "2": 1
+      },
+      "rows": 800,
+      "supervised_targets": 800
+    },
+    "source_corrected_camera_geometry_camera_obj_abs_dist": {
+      "endpoints": 791,
+      "family_count_distribution": {
+        "1": 791
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 9,
+      "multi_request_percent": 1.1378002528445006,
+      "request_count_distribution": {
+        "1": 782,
+        "2": 9
+      },
+      "rows": 800,
+      "supervised_targets": 800
+    },
+    "source_gt_uniform_causal_direct_answer": {
+      "endpoints": 1018,
+      "family_count_distribution": {
+        "1": 1018
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 2,
+      "multi_request_percent": 0.19646365422396855,
+      "request_count_distribution": {
+        "1": 1016,
+        "2": 2
+      },
+      "rows": 3635,
+      "supervised_targets": 3635
+    },
+    "source_verified_arkit_pose_numeric_camera_rotation": {
+      "endpoints": 945,
+      "family_count_distribution": {
+        "1": 945
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 945
+      },
+      "rows": 945,
+      "supervised_targets": 945
+    }
+  },
+  "coverage": {
+    "endpoints": 77549,
+    "family_count_distribution": {
+      "1": 77549
+    },
+    "multi_family_endpoints": 0,
+    "multi_family_percent": 0.0,
+    "multi_request_endpoints": 2022,
+    "multi_request_percent": 2.607383718681092,
+    "request_count_distribution": {
+      "1": 75527,
+      "2": 1363,
+      "3": 153,
+      "4": 98,
+      "5": 217,
+      "6": 44,
+      "7": 147
+    }
+  },
+  "definition": "Ordered observation-media references accumulated through each supervised assistant endpoint, preserving chunk boundaries and excluding option images; request text removes known boilerplate/options.",
+  "endpoint_unit_boundary": "Exact manifest-reference identity, not byte/pixel-equivalence or all latent histories from the same scene. Different sampling packets are separate histories. No image-content deduplication is claimed.",
+  "flattened_frame_sensitivity": {
+    "endpoints": 77549,
+    "family_count_distribution": {
+      "1": 77549
+    },
+    "multi_family_endpoints": 0,
+    "multi_family_percent": 0.0,
+    "multi_request_endpoints": 2022,
+    "multi_request_percent": 2.607383718681092,
+    "request_count_distribution": {
+      "1": 75527,
+      "2": 1363,
+      "3": 153,
+      "4": 98,
+      "5": 217,
+      "6": 44,
+      "7": 147
+    }
+  },
+  "format": "worldide.training_coverage_audit.v1",
+  "inference": "Complementarity must be described at the resolution established by the coverage audit; request format alone is not a novel optimization mechanism.",
+  "main_encoder_training_exposure": {
+    "boundary": "Probe-fitting train/validation videos are disjoint; validation sources are not held out from main encoder SFT. Capture IDs do not identify distinct visits/rooms.",
+    "by_component": {
+      "official_ost_train_multiturn_scene": {
+        "overlapping_captures": 130,
+        "training_rows": 130
+      },
+      "source_verified_arkit_pose_numeric_camera_rotation": {
+        "overlapping_captures": 128,
+        "training_rows": 174
+      }
+    },
+    "identity_rule": "OST scan_id with Training_ removed and ARKit source_video_id match official ARKit capture IDs",
+    "overlapping_main_training_captures": 130,
+    "probe_relations_sha256": "13b652b96d9143a637762336968ca0a5231a0c187e0cfcf5a61bb870f402f968",
+    "probe_validation_captures": 130
+  },
+  "operation_count_boundary": "distinct_requests counts normalized grounded requests, not a validated semantic operator ontology. Surface paraphrases may remain. Annotated operation kinds are reported only when source certificates declare them.",
+  "ordinary_qa_control": {
+    "budget_reserved": "one new SFT; no CUDA training launched by this audit",
+    "decision": "do_not_launch_identity_control",
+    "identity_conversion_changes": {
+      "messages": 0,
+      "supervised_token_masks": 0,
+      "targets": 0,
+      "token_budget": 0,
+      "visual_inputs": 0
+    },
+    "input_is_already_natural_language": true,
+    "reason": "Converting the current requests to ordinary natural-language spatial QA is an identity transformation. A paraphrase comparison tests wording; changed masks or grouping test a different intervention.",
+    "structured_operation_serialization_found": 0
+  },
+  "per_family": [
+    {
+      "endpoints": 28018,
+      "family": "categorical",
+      "family_count_distribution": {
+        "1": 28018
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 2,
+      "multi_request_percent": 0.007138268256121065,
+      "request_count_distribution": {
+        "1": 28016,
+        "2": 2
+      },
+      "rows": 30635,
+      "supervised_targets": 30635
+    },
+    {
+      "endpoints": 2525,
+      "family": "metric",
+      "family_count_distribution": {
+        "1": 2525
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 20,
+      "multi_request_percent": 0.7920792079207921,
+      "request_count_distribution": {
+        "1": 2505,
+        "2": 20
+      },
+      "rows": 2545,
+      "supervised_targets": 2545
+    },
+    {
+      "endpoints": 2000,
+      "family": "observer_motion_pool",
+      "family_count_distribution": {
+        "1": 2000
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 2000,
+      "multi_request_percent": 100.0,
+      "request_count_distribution": {
+        "2": 1341,
+        "3": 153,
+        "4": 98,
+        "5": 217,
+        "6": 44,
+        "7": 147
+      },
+      "rows": 5911,
+      "supervised_targets": 5911
+    },
+    {
+      "endpoints": 45006,
+      "family": "trajectory_pool",
+      "family_count_distribution": {
+        "1": 45006
+      },
+      "multi_family_endpoints": 0,
+      "multi_family_percent": 0.0,
+      "multi_request_endpoints": 0,
+      "multi_request_percent": 0.0,
+      "request_count_distribution": {
+        "1": 45006
+      },
+      "rows": 6381,
+      "supervised_targets": 45006
+    }
+  ],
+  "row_request_formats": {
+    "natural_language_instruction": 990,
+    "natural_language_question": 44482
+  },
+  "rows": 45472,
+  "source_benchmark_relationship": [
+    {
+      "family": "categorical",
+      "rows": 30635,
+      "source": "synthetic source-grounded spatial QA"
+    },
+    {
+      "family": "metric",
+      "rows": 2545,
+      "source": "1600 corrected ScanNet camera geometry and 945 ARKit camera rotation"
+    },
+    {
+      "family": "trajectory_pool",
+      "rows": 6381,
+      "source": "official OST training scenes; multi-turn mixed spatial QA, not solely moving-object trajectories"
+    },
+    {
+      "family": "observer_motion_pool",
+      "rows": 5911,
+      "source": "SIS-Motion training split; 3911 mixed MCQ plus 2000 motion-intention records, not solely ego-motion targets"
+    }
+  ],
+  "status": "complete",
+  "supervised_answer_events": 84097,
+  "train_sha256": "d675587d574cfda6d1f7dc34c695b761f3e90d276b89de0b1b01e3b513cfe511",
+  "unclassified_requests": []
+}

@@ -1,0 +1,54 @@
+{
+  "format": "arr_spatial.worldide_joint_primary_result.v1",
+  "status": "ost_ucs_sis_complete_vstat_comparison_and_mechanism_pending",
+  "scientific_question_id": "SQ4",
+  "checkpoint": "worldide_chrono_sis_mass35_20261007/final_model",
+  "materialization_marker_sha256": "b176a071f68be04130bf41db4dc55d85e137eff87068c66dbefda0792de952dd",
+  "completed_endpoints": [
+    "OST-Bench",
+    "UCS-Bench",
+    "SIS-Bench"
+  ],
+  "third_endpoint_candidates": [
+    "SIS-Bench",
+    "VSTAT"
+  ],
+  "provisional_third_endpoint": "SIS-Bench",
+  "ost": {
+    "overall_percent": 64.10370897198396,
+    "target_percent": 63.0,
+    "scenes": 1386,
+    "turns": 10165,
+    "scored_items": 9528,
+    "protocol": "complete source-disjoint model-only; full chronological multi-turn visual history; greedy generation",
+    "remote_result": "worldide_chrono_source35_ost_20261008/RESULT.json",
+    "remote_execution_contract": "evaluation/execution_contract.json"
+  },
+  "ucs": {
+    "overall_percent": 58.71333497658368,
+    "target_percent": 54.0,
+    "correct": 4764,
+    "total": 8114,
+    "protocol": "complete timestamp-causal model-only; Uniform-128; task-blind default; native-letter decoding",
+    "remote_result": "worldide_chrono_source35_ucs_20261008/RESULT.json",
+    "remote_official_score": "evaluation/official_score.json"
+  },
+  "sis": {
+    "overall_percent": 77.75947281713344,
+    "correct": 3776,
+    "total": 4856,
+    "videos": 1601,
+    "invalid_answers": 0,
+    "full_coverage": true,
+    "matched_base_percent": 65.09472817133444,
+    "candidate_minus_base_pp": 12.664744645799004,
+    "protocol": "complete official main 32-image model-only; identical cached tensors and scorer to matched base",
+    "cache_processor_rebind": "cache32_main_processor_rebound_20261008/PROCESSOR_REBIND.json",
+    "remote_result": "worldide_chrono_source35_sis_complete_20261008/RESULT.json"
+  },
+  "two_endpoint_mean_percent": 61.40852197428382,
+  "three_endpoint_sis_mean_percent": 66.85883892190036,
+  "score_decision": "passes_ost_and_ucs_targets; complete_sis_positive; vstat_not_yet_complete",
+  "mechanism_decision": "pending_correct_state_vs_source_deranged_state_control",
+  "historical_non_primary_results_excluded": true
+}

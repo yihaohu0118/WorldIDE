@@ -1,0 +1,10 @@
+pair_family,encoder,pairs,single_accuracy_percent,pair_accuracy_percent,valid_output_percent
+same_sector_different_threshold_answer,official_base,106,51.886792452830186,16.037735849056602,100.0
+same_sector_different_threshold_answer,joint,106,56.60377358490566,23.58490566037736,100.0
+same_sector_different_threshold_answer,worldide,106,54.24528301886793,20.754716981132077,100.0
+same_sector_distance_different_first_seen,official_base,137,39.41605839416058,13.86861313868613,95.98540145985402
+same_sector_distance_different_first_seen,joint,137,62.40875912408759,34.306569343065696,100.0
+same_sector_distance_different_first_seen,worldide,137,63.13868613138687,37.95620437956204,100.0
+same_threshold_answer_different_sector,official_base,383,22.845953002610965,3.3942558746736298,100.0
+same_threshold_answer_different_sector,joint,383,26.10966057441253,4.177545691906006,100.0
+same_threshold_answer_different_sector,worldide,383,23.10704960835509,3.1331592689295036,100.0

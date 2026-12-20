@@ -1,0 +1,30 @@
+{
+  "datasets": {
+    "ARKitScenes": {
+      "rows": 945,
+      "unique_images": 15120
+    },
+    "OST-Bench": {
+      "rows": 6381,
+      "unique_images": 206433
+    },
+    "SIS-Motion-54K": {
+      "rows": 5911,
+      "unique_images": 64000
+    },
+    "VLM-3R-DATA + ScanNet": {
+      "rows": 1600,
+      "unique_images": 16726
+    }
+  },
+  "format": "worldide.third_party_source_mapping_summary.v1",
+  "mapping_bytes": 3804411,
+  "mapping_file": "manifests/third_party_source_mapping.jsonl.gz",
+  "mapping_sha256": "4e9ebcea7ae5b73c7febf2139f2450ce2facedbee81579e9f3adcdf7116c0607",
+  "paper": "arXiv:2611.41228",
+  "privacy_audit": {
+    "private_strings": 0
+  },
+  "total_mapped_rows": 14837,
+  "total_unique_images": 302279
+}

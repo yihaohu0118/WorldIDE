@@ -1,0 +1,176 @@
+{
+  "arm": "worldide",
+  "bearing_consistency_residual_degrees": {
+    "mean": 14.972293853759766,
+    "median": 9.366500854492188
+  },
+  "by_operator": {
+    "bearing": {
+      "accuracy_percent": 18.269896193771626,
+      "queries": 1445
+    },
+    "between_distance": {
+      "accuracy_percent": 20.76388888888889,
+      "queries": 1440
+    },
+    "currently_visible": {
+      "accuracy_percent": 82.56055363321799,
+      "queries": 1445
+    },
+    "distance": {
+      "accuracy_percent": 25.19031141868512,
+      "queries": 1445
+    },
+    "first_seen_turn": {
+      "accuracy_percent": 77.85467128027682,
+      "queries": 1445
+    },
+    "last_seen_turn": {
+      "accuracy_percent": 65.9515570934256,
+      "queries": 1445
+    },
+    "left_of": {
+      "accuracy_percent": 53.95833333333333,
+      "queries": 1440
+    },
+    "nearer_to_camera": {
+      "accuracy_percent": 56.80555555555556,
+      "queries": 1440
+    },
+    "signed_sector": {
+      "accuracy_percent": 49.06574394463668,
+      "queries": 1445
+    },
+    "within_distance": {
+      "accuracy_percent": 86.50519031141869,
+      "queries": 1445
+    }
+  },
+  "checkpoint_marker_sha256": "0f1e054316cdbada3e1959e36c354cd03a08ed0ddddda53a2ee42792dc93c8a4",
+  "claim_boundary": "Matched auxiliary probe on frozen taskblind-v3 encoder features; native benchmark scores are unchanged.",
+  "content_query_accuracy_percent": 53.70280568063735,
+  "coverage": {
+    "relations": 7620,
+    "states": 2756,
+    "validation_endpoints": 514,
+    "validation_physical_videos": 130,
+    "validation_queries": 14435,
+    "validation_relations": 1445
+  },
+  "data_sha256": {
+    "DATA_AUDIT.json": "cd98d212efa4faf4fca1a8b9795b5fea60f02d137c60dc85c686f7799a50c684",
+    "REPORT.json": "0902eb2312acaaab118536196c70bb6a830c68bcb831801cc90a02c92098de05",
+    "queries_validation.parquet": "01cfde5e07c16dcfd6c2b7abb6920f3d6c6ad7256ace232bee34d9beadac6551",
+    "relations_train.parquet": "3a643ad1f0844922fd75f7f0ea7da32e227b5fd586300525bca6015821f52a86",
+    "relations_validation.parquet": "13b652b96d9143a637762336968ca0a5231a0c187e0cfcf5a61bb870f402f968"
+  },
+  "distance_consistency_residual_m": {
+    "mean": 0.545662522315979,
+    "median": 0.4489222764968872
+  },
+  "endpoint_joint_accuracy_percent": 0.38910505836575876,
+  "entity_relation_joint_accuracy_percent": 44.42906574394463,
+  "feature_files": {
+    "shard0.npz": "bc9f287f1adaacdb4b8d088e22fb8803ba91175d08bb93b466373a159128159c",
+    "shard1.npz": "68ff9c74fe6ed7f2b5c1f98f0da2c156d49d14f7b07db0ee50e83b1aa6401926",
+    "shard2.npz": "02e65085f4969f3e42bd600d60723c2207aef87d5ebe2bea5ab13dcf833c9bf1",
+    "shard3.npz": "2d7954c3f81b9c4dfceaa8d9ee0c9a235645eb9c15b3d457465c6eb94ebeca15",
+    "shard4.npz": "11d9a3e3cd2e6bc718f6ad2317aa5e2255bfd85566bc63848d7cc21d17f5f82e",
+    "shard5.npz": "8541554f58365eed88dd7a3b320d50b7a8a6fb1f16405d1e8646ca44e51c305f",
+    "shard6.npz": "a265f6a55d1cc8855f764e31883732208bdbd66d934587a1ebfd831d47e00bed",
+    "shard7.npz": "dc5f529b0b72360f7a7a5a190bb08c0a70a1107f6c59a749fa52738bab70ff1a"
+  },
+  "format": "arr_spatial.taskblind_state_probe.v1",
+  "status": "complete",
+  "training": {
+    "batch_size": 64,
+    "epochs": 80,
+    "learning_rate": 0.001,
+    "loss_history": [
+      0.9574662907836363,
+      0.6843294464435774,
+      0.6547034554874774,
+      0.6192345818907944,
+      0.6067939671044497,
+      0.5818051683534052,
+      0.5762953942584008,
+      0.5553337077504581,
+      0.5459046674143407,
+      0.5361174808949539,
+      0.528705816907981,
+      0.5217649346774387,
+      0.5131757631129825,
+      0.5021986506648899,
+      0.492984316398188,
+      0.4865163082314521,
+      0.48187840937339155,
+      0.4731814609360449,
+      0.470027640001061,
+      0.46616153772344293,
+      0.45095065666228223,
+      0.4399810116930106,
+      0.43401075208309997,
+      0.43682073102783914,
+      0.42645113769265797,
+      0.41930751671496125,
+      0.4071142906995164,
+      0.39598953263046816,
+      0.387740579462543,
+      0.3856995231711987,
+      0.3792642069231604,
+      0.3640808930102083,
+      0.35231217158209416,
+      0.3490331013178088,
+      0.3412709687788462,
+      0.3297838908188122,
+      0.3186106995208976,
+      0.31261415195833775,
+      0.3123770204094267,
+      0.30754969998733284,
+      0.2899061565853886,
+      0.27517791599342506,
+      0.26799479787497177,
+      0.2657377964135298,
+      0.26806114752268057,
+      0.2515854362359981,
+      0.24412914296400914,
+      0.23974309600505633,
+      0.22631290124863693,
+      0.2324312092717161,
+      0.22530913107173958,
+      0.20747696278021507,
+      0.2017072516003835,
+      0.20018175782002123,
+      0.20652661941100642,
+      0.20283216284107916,
+      0.1979437594868473,
+      0.18943659838327429,
+      0.17795493576637247,
+      0.17603337995170318,
+      0.175897488889006,
+      0.18335500820395872,
+      0.18543914966669278,
+      0.19542701888022965,
+      0.18172613308601773,
+      0.16244822517805493,
+      0.16750663964404272,
+      0.15614014756433742,
+      0.15177641325082974,
+      0.14365567205492982,
+      0.14374815449886716,
+      0.1411727638435118,
+      0.1419103897570335,
+      0.13972351915135825,
+      0.1295407944426094,
+      0.1299520249372905,
+      0.1397523449868271,
+      0.1630163223473067,
+      0.14406124003154716,
+      0.14612111380112539
+    ],
+    "optimizer": "AdamW",
+    "seed": 413,
+    "validation_used_for_training_or_selection": false,
+    "weight_decay": 0.001
+  }
+}

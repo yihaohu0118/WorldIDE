@@ -1,0 +1,175 @@
+{
+  "arm": "official_base",
+  "bearing_consistency_residual_degrees": {
+    "mean": 15.0648193359375,
+    "median": 9.687164306640625
+  },
+  "by_operator": {
+    "bearing": {
+      "accuracy_percent": 17.231833910034602,
+      "queries": 1445
+    },
+    "between_distance": {
+      "accuracy_percent": 18.26388888888889,
+      "queries": 1440
+    },
+    "currently_visible": {
+      "accuracy_percent": 82.14532871972318,
+      "queries": 1445
+    },
+    "distance": {
+      "accuracy_percent": 23.94463667820069,
+      "queries": 1445
+    },
+    "first_seen_turn": {
+      "accuracy_percent": 81.24567474048443,
+      "queries": 1445
+    },
+    "last_seen_turn": {
+      "accuracy_percent": 63.18339100346021,
+      "queries": 1445
+    },
+    "left_of": {
+      "accuracy_percent": 55.41666666666667,
+      "queries": 1440
+    },
+    "nearer_to_camera": {
+      "accuracy_percent": 55.13888888888889,
+      "queries": 1440
+    },
+    "signed_sector": {
+      "accuracy_percent": 43.46020761245675,
+      "queries": 1445
+    },
+    "within_distance": {
+      "accuracy_percent": 86.22837370242215,
+      "queries": 1445
+    }
+  },
+  "checkpoint_marker_sha256": "d6064580066144d371bfe37a1f22e28e03df68a63aca767f6c7a1edf39a3d3e3",
+  "claim_boundary": "Matched auxiliary probe on frozen taskblind-v3 encoder features; native benchmark scores are unchanged.",
+  "content_query_accuracy_percent": 52.635954277797026,
+  "coverage": {
+    "relations": 7620,
+    "states": 2756,
+    "validation_endpoints": 514,
+    "validation_physical_videos": 130,
+    "validation_queries": 14435,
+    "validation_relations": 1445
+  },
+  "data_sha256": {
+    "DATA_AUDIT.json": "cd98d212efa4faf4fca1a8b9795b5fea60f02d137c60dc85c686f7799a50c684",
+    "REPORT.json": "0902eb2312acaaab118536196c70bb6a830c68bcb831801cc90a02c92098de05",
+    "queries_validation.parquet": "01cfde5e07c16dcfd6c2b7abb6920f3d6c6ad7256ace232bee34d9beadac6551",
+    "relations_train.parquet": "3a643ad1f0844922fd75f7f0ea7da32e227b5fd586300525bca6015821f52a86",
+    "relations_validation.parquet": "13b652b96d9143a637762336968ca0a5231a0c187e0cfcf5a61bb870f402f968"
+  },
+  "distance_consistency_residual_m": {
+    "mean": 0.6213032007217407,
+    "median": 0.5101092457771301
+  },
+  "endpoint_joint_accuracy_percent": 0.19455252918287938,
+  "entity_relation_joint_accuracy_percent": 44.048442906574394,
+  "feature_files": {
+    "shard0.npz": "e838c823df177aefb3cc257113c45a99097e5f41cb1aa8b76a20b2ef2076fb31",
+    "shard1.npz": "51007a322b298229dc5fe72581861c2c21a3af60ef40ac86b77c026139188cb7",
+    "shard2.npz": "3a3a8ea5cd91e0baab6a8b4e6cfe95dc4246ee3f611da79fa0ab5daf12150ba8",
+    "shard3.npz": "8dc48ccbb69af9e9d76a14b9a9483b954c287205786521de43eb85b7f6ce5b5e",
+    "shard4.npz": "e845325c934bf6c7ea6650e4584b8235a8505986ed5c479d878877d2d47da4cd",
+    "shard5.npz": "f3daee2248ee65674b3916ab4db3eb7bb0231ac90827657ca1c00e1c05ae3004",
+    "shard6.npz": "549ece094bdbb7eb9ce49499d15de3ada78afab759e3a1534bc49ee0a718aa4b"
+  },
+  "format": "arr_spatial.taskblind_state_probe.v1",
+  "status": "complete",
+  "training": {
+    "batch_size": 64,
+    "epochs": 80,
+    "learning_rate": 0.001,
+    "loss_history": [
+      0.9600243052256476,
+      0.6849971579522202,
+      0.6479763745032635,
+      0.6241023153373876,
+      0.603751978923365,
+      0.5814209340773907,
+      0.5702632432131424,
+      0.5546535410217404,
+      0.5439633536584598,
+      0.5310429110354984,
+      0.5240573732508826,
+      0.5137166156596744,
+      0.512486428944106,
+      0.510752238870896,
+      0.4990036665778799,
+      0.48683677905613615,
+      0.477556286091657,
+      0.4783842996838166,
+      0.46828915562826334,
+      0.4632430906148301,
+      0.45555831415137066,
+      0.44911979615073844,
+      0.44133010015045243,
+      0.4413622961830847,
+      0.43555090445833106,
+      0.4269824946664043,
+      0.417512561242605,
+      0.4146994060462283,
+      0.4077276022163863,
+      0.3956271720301245,
+      0.39186468720436096,
+      0.38312560504244775,
+      0.3739366439199939,
+      0.36389929670648474,
+      0.3550991833824472,
+      0.34740920902527483,
+      0.33740509631707494,
+      0.3324728452974988,
+      0.31950851752585974,
+      0.32123545088718847,
+      0.3104768926949845,
+      0.3044996192467581,
+      0.29223861629815445,
+      0.2776618804206553,
+      0.2764426494382091,
+      0.26742109518075724,
+      0.2516149623492329,
+      0.24793371389207153,
+      0.2432922889891359,
+      0.23488130643195712,
+      0.23206673178476156,
+      0.21971320337855937,
+      0.2152674773458353,
+      0.23158692238257103,
+      0.2132059732048782,
+      0.20423607036624988,
+      0.19798608277876353,
+      0.19182947124402547,
+      0.19104967857759023,
+      0.18750859658742688,
+      0.18141934828659922,
+      0.17194406887919633,
+      0.16269432968392813,
+      0.1600060934565731,
+      0.15806217860315264,
+      0.16467393443142017,
+      0.18327837783036774,
+      0.17939648930866695,
+      0.15290942957106324,
+      0.14456708752310155,
+      0.14327053756443495,
+      0.1385448130289304,
+      0.13207591133019358,
+      0.1302435558634935,
+      0.1284805855032095,
+      0.12705218492402243,
+      0.13291787993662135,
+      0.1377181563641607,
+      0.15040825261283167,
+      0.14949674888984443
+    ],
+    "optimizer": "AdamW",
+    "seed": 413,
+    "validation_used_for_training_or_selection": false,
+    "weight_decay": 0.001
+  }
+}

@@ -1,0 +1,29 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.pytest_cache/
+*.log
+*.tmp
+.venv/
+venv/
+
+# Large dataset, mapping, diagnostic, and media artifacts fetched from Hugging Face
+# (yihsh/WorldIDE-Annotations) or materialized locally
+data/*.parquet
+data/media_shards/
+data/manifests/*.jsonl.gz
+data/diagnostics/arkit_diagnostic_frame_mapping.json
+data/diagnostics/pairacc/*.csv
+data/diagnostics/pairacc/*.jsonl
+data/diagnostics/state_plane/*.parquet
+
+# Local training, media reconstruction, and evaluation outputs
+worldide_media/
+local_worldide_train/
+local_joint_train/
+local_ablation_*/
+outputs/
+checkpoints/
+sis_cache/
+ucs_work/

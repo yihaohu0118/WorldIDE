@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models"
+message: "If you use WorldIDE code, annotations, diagnostics, or checkpoints, please cite this paper."
+type: software
+authors:
+  - family-names: Hu
+    given-names: Yihao
+  - family-names: Wang
+    given-names: Pan
+  - family-names: Lin
+    given-names: Yitong
+  - family-names: Zeng
+    given-names: Xianglong
+  - family-names: Liu
+    given-names: Deyuan
+  - family-names: Wan
+    given-names: Mingda
+  - family-names: Wang
+    given-names: Hang
+  - family-names: Tong
+    given-names: Yongqi
+  - family-names: Wu
+    given-names: Wei
+  - family-names: Wen
+    given-names: Zhihao
+identifiers:
+  - type: other
+    value: arXiv:2611.41228
+    description: arXiv preprint
+url: "https://arxiv.org/abs/2611.41228"
+repository-code: "https://github.com/yihaohu0118/WorldIDE"
+license: Apache-2.0
+year: 2026

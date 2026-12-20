@@ -1,0 +1,16 @@
+{
+  "exposure_disclosure": "All 130 diagnostic validation captures (119 visits) are held out from probe-head fitting, but appear among encoder SFT sources (Appendix H).",
+  "format": "worldide.taskblind_state_plane_diagnostics.v1",
+  "paper": "arXiv:2611.41228",
+  "portable_media_prefix": "media/diagnostics/arkit_taskblind_v3/",
+  "query_independent_observation_access": true,
+  "source_dataset": "ARKitScenes (https://github.com/apple/ARKitScenes)",
+  "status": "DATA_READY",
+  "train_queries": 61561,
+  "train_relations": 6175,
+  "unique_validation_arkit_videos": 130,
+  "unique_validation_images": 4160,
+  "validation_queries": 14435,
+  "validation_relations": 1445,
+  "validation_states": 520
+}

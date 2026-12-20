@@ -1,0 +1,5 @@
+family,rows,supervised_targets,endpoints,multi_request_endpoints,multi_request_percent,multi_family_endpoints,multi_family_percent
+categorical,30635,30635,28018,2,0.007138268256121065,0,0.0
+metric,2545,2545,2525,20,0.7920792079207921,0,0.0
+observer_motion_pool,5911,5911,2000,2000,100.0,0,0.0
+trajectory_pool,6381,45006,45006,0,0.0,0,0.0

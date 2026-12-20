@@ -1,0 +1,2246 @@
+{
+  "examples": {
+    "categorical": {
+      "certificates": {
+        "streaming_state_certificate": {
+          "format": "iclr_spatial.uniform_causal_state_orbits.v1",
+          "frame_indices": [
+            0,
+            2,
+            4,
+            7,
+            9,
+            11,
+            14,
+            16,
+            19,
+            21,
+            23,
+            26,
+            28,
+            31,
+            33,
+            35,
+            38,
+            40,
+            42,
+            45,
+            47,
+            50,
+            52,
+            54,
+            57,
+            59,
+            62,
+            64,
+            66,
+            69,
+            71,
+            73,
+            76,
+            78,
+            81,
+            83,
+            85,
+            88,
+            90,
+            93,
+            95,
+            97,
+            100,
+            102,
+            104,
+            107,
+            109,
+            112,
+            114,
+            116,
+            119,
+            121,
+            124,
+            126,
+            128,
+            131,
+            133,
+            135,
+            138,
+            140,
+            143,
+            145,
+            147,
+            150,
+            152,
+            155,
+            157,
+            159,
+            162,
+            164,
+            167,
+            169,
+            171,
+            174,
+            176,
+            178,
+            181,
+            183,
+            186,
+            188,
+            190,
+            193,
+            195,
+            198,
+            200,
+            202,
+            205,
+            207,
+            209,
+            212,
+            214,
+            217,
+            219,
+            221,
+            224,
+            226,
+            229,
+            231,
+            233,
+            236,
+            238,
+            240,
+            243,
+            245,
+            248,
+            250,
+            252,
+            255,
+            257,
+            260,
+            262,
+            264,
+            267,
+            269,
+            271,
+            274,
+            276,
+            279,
+            281,
+            283,
+            286,
+            288,
+            291,
+            293,
+            295,
+            298,
+            300,
+            303
+          ],
+          "future_frames_used": false,
+          "option_orbit": "full",
+          "policy": "uniform_fixed_max_count_causal",
+          "proof_operation": "remembered_object_bearing",
+          "query_time": 75.9,
+          "source_answer": "B",
+          "source_gt": true,
+          "target_answer": "D"
+        }
+      },
+      "component": "source_gt_uniform_causal_direct_answer",
+      "messages": [
+        {
+          "content": [
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/000.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/001.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/002.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/003.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/004.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/005.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/006.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/007.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/008.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/009.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/010.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/011.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/012.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/013.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/014.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/015.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/016.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/017.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/018.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/019.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/020.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/021.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/022.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/023.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/024.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/025.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/026.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/027.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/028.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/029.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/030.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/031.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/032.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/033.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/034.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/035.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/036.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/037.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/038.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/039.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/040.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/041.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/042.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/043.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/044.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/045.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/046.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/047.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/048.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/049.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/050.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/051.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/052.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/053.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/054.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/055.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/056.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/057.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/058.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/059.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/060.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/061.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/062.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/063.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/064.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/065.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/066.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/067.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/068.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/069.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/070.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/071.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/072.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/073.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/074.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/075.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/076.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/077.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/078.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/079.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/080.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/081.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/082.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/083.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/084.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/085.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/086.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/087.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/088.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/089.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/090.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/091.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/092.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/093.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/094.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/095.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/096.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/097.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/098.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/099.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/100.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/101.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/102.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/103.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/104.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/105.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/106.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/107.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/108.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/109.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/110.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/111.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/112.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/113.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/114.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/115.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/116.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/117.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/118.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/119.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/120.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/121.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/122.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/123.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/124.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/125.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/126.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "media/abd8a3e886aa0246a7cb94ebccc5d6f098c4ba2c22a8dbbc2d2b46eacb4ab0b5/127.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "You are evaluating a video understanding task. Based on the video frames provided, answer the following multiple choice question.\n\nQuestion: Based on everything you have seen, from your current position and facing direction, where is the treadmill you saw earlier?\n\nOptions:\nA. behind you\nB. to your left\nC. ahead of you\nD. to your right\n\nInstructions:\n- Respond with ONLY the letter of your answer (for example, A or B).\n- Do not include an explanation or any additional text.\n\nYour answer:\n",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "D",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        }
+      ],
+      "num_images": 128,
+      "num_turns": 1,
+      "semantic_source_sha256": "b95c35da98a8a3d7e2d54897820bafd2b2f1c347377513de3891e3c365ceca6e",
+      "source_group_sha256": NaN,
+      "source_uid": NaN,
+      "target_contract": "letter_only",
+      "uid": "uniform-direct-b95c35da98a8a3d7e2d54897820bafd2-D",
+      "workfirst_family": "L",
+      "worldide_family": "chronoreplay_native"
+    },
+    "metric": {
+      "certificates": {
+        "camera_geometry_numeric_certificate": {
+          "benchmark_fields_read": false,
+          "corrected_upstream_target": true,
+          "deterministic_visible_options": [
+            "3.4",
+            "1.2",
+            "4.5",
+            "6.7"
+          ],
+          "evaluation_results_read": false,
+          "format": "iclr_spatial.camera_geometry_numeric_restore.v1",
+          "frame_selection": "question_anchors_plus_uniform_context",
+          "numeric_source_answer": "4.5",
+          "numeric_to_mcq": true,
+          "parent_component": "source_corrected_camera_geometry_camera_obj_abs_dist",
+          "question_referenced_frames_retained": true,
+          "rendered_target": "4.5",
+          "restored_from_numeric_to_mcq": true,
+          "selected_source_frame_indices_1based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            11,
+            14,
+            16,
+            18,
+            21,
+            23,
+            25,
+            28,
+            30,
+            32
+          ],
+          "source_capability": "camera_obj_abs_dist",
+          "source_frame_count": 32,
+          "source_gt_answer_preserved": true,
+          "source_mcq_option_rotation": false,
+          "source_scene_sha256": "0138c3e7aede6c97ad56f932ad62311c5c1ae4bbbd1925bd31dc945ef79b4290",
+          "source_video_identity_sha256": "9988657d14711760380f6c59508542ba7fccabe0da655a4993b6f901088b1c4c",
+          "teacher_completion": false,
+          "teacher_text": false,
+          "upstream_corrected_parquet_sha256": "09a15dc5dfbafc0237a97905c8cb8d1fe6d64f557b943aa57c6c8117111dc7fd",
+          "upstream_record_id_sha256": "9410a659f6a825c69f29aafc0fe45977710efff638aeb70863346d8c1dddef5a"
+        },
+        "data_certificate": {
+          "corrected_upstream_target": true,
+          "deterministic_visible_options": [
+            "3.4",
+            "1.2",
+            "4.5",
+            "6.7"
+          ],
+          "format": "iclr_spatial.vlm3r_corrected_camera_direct_sft.v2",
+          "frame_selection": "question_anchors_plus_uniform_context",
+          "numeric_source_answer": "4.5",
+          "numeric_to_mcq": true,
+          "question_referenced_frames_retained": true,
+          "selected_source_frame_indices_1based": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            11,
+            14,
+            16,
+            18,
+            21,
+            23,
+            25,
+            28,
+            30,
+            32
+          ],
+          "source_capability": "camera_obj_abs_dist",
+          "source_frame_count": 32,
+          "source_gt_answer_preserved": true,
+          "source_mcq_option_rotation": false,
+          "source_scene_sha256": "0138c3e7aede6c97ad56f932ad62311c5c1ae4bbbd1925bd31dc945ef79b4290",
+          "source_video_identity_sha256": "9988657d14711760380f6c59508542ba7fccabe0da655a4993b6f901088b1c4c",
+          "teacher_completion": false,
+          "teacher_text": false,
+          "upstream_corrected_parquet_sha256": "09a15dc5dfbafc0237a97905c8cb8d1fe6d64f557b943aa57c6c8117111dc7fd",
+          "upstream_record_id_sha256": "9410a659f6a825c69f29aafc0fe45977710efff638aeb70863346d8c1dddef5a"
+        }
+      },
+      "component": "source_corrected_camera_geometry_camera_obj_abs_dist",
+      "messages": [
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 1 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000000.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 2 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000004.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 3 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000008.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 4 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000012.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 5 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000016.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 8 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000029.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 11 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000041.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 14 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000053.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 16 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000061.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 18 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000070.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 21 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000082.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 23 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000090.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 25 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000098.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 28 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000111.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 30 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000119.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Source frame 32 of 32.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/dev_shm/spatial_sft/vsi_native128_336_20260805/vsi_uniform128_media/91/91bfafba6d93c7dac80e9508cf77ca521c7b5919132bba6a1087ba5b1cce474e/frame_000127.jpg",
+              "image_role": "observation",
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "You are evaluating a video understanding task. Based on the video frames provided, answer the following question with a number.\n\nQuestion: These are frames of a video.\nWhat is the approximate distance (in meters) between the camera (or the person filming) and the nearest point of the window in frame 5 of 32?\n\nInstructions:\n- Respond with ONLY the number, using the same unit as the question.\n- Do not include any explanation, unit text, or additional text.\n\nYour answer:",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "4.5",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        }
+      ],
+      "num_images": 16,
+      "num_turns": 1,
+      "semantic_source_sha256": NaN,
+      "source_group_sha256": "0138c3e7aede6c97ad56f932ad62311c5c1ae4bbbd1925bd31dc945ef79b4290",
+      "source_uid": "dd06629cf69cb9baa775fc2b03319574e4cb23bcaffb76f247570a58295d37b8",
+      "target_contract": "numeric_answer",
+      "uid": "vlm3r-camera-dd06629cf69cb9baa775fc2b-numeric-32209ccbf8a8",
+      "workfirst_family": "N",
+      "worldide_family": "chronoreplay_native"
+    },
+    "observer_motion": {
+      "certificates": {
+        "data_certificate": {
+          "benchmark_examples_used": false,
+          "frame_indices": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            33,
+            37,
+            41,
+            45,
+            49,
+            53,
+            57,
+            61,
+            66,
+            70,
+            74,
+            78,
+            82,
+            86,
+            90,
+            94,
+            99,
+            103,
+            107,
+            111,
+            115,
+            119,
+            123,
+            128
+          ],
+          "source": "SIS-Motion-54K official training split",
+          "source_sha256": "cb1e1f223294cb50fd075b018bd2977bfad57dcf0babbead9f147c5931f00ba8",
+          "source_video": "AirScape_dataset/AirScape_Train_8649.mp4"
+        }
+      },
+      "component": "sis_author_motion_intention",
+      "messages": [
+        {
+          "content": [
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/000.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/001.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/002.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/003.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/004.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/005.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/006.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/007.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/008.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/009.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/010.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/011.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/012.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/013.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/014.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/015.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/016.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/017.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/018.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/019.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/020.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/021.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/022.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/023.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/024.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/025.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/026.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/027.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/028.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/029.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/030.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_sis_20261007/sis_training_ready/images/063162d751ecddb88d2b6101/031.jpg",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "What motion intention does the drone exhibit in the video? Please describe.",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "The drone flies slowly forward while maintaining a steady altitude and keeps the building centered within the camera's field of view.",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        }
+      ],
+      "num_images": 32,
+      "num_turns": 1,
+      "semantic_source_sha256": "cb1e1f223294cb50fd075b018bd2977bfad57dcf0babbead9f147c5931f00ba8",
+      "source_group_sha256": NaN,
+      "source_uid": "3955_motion",
+      "target_contract": NaN,
+      "uid": "sis-train-3955_motion",
+      "workfirst_family": NaN,
+      "worldide_family": "sis_native"
+    },
+    "trajectory": {
+      "certificates": {
+        "ost_official_train_certificate": {
+          "causal_multi_round": true,
+          "format": "iclr_spatial.ost_official_train_multiturn_sft.v2",
+          "future_frames_visible": false,
+          "matches_official_qwen_inference_layout": true,
+          "scan_id": "Training_47332152",
+          "scientific_question_id": "SQ2",
+          "source_license": "CC-BY-NC-4.0",
+          "source_split": "official_ost_train",
+          "supervised_turns": 8,
+          "system_prompt_repeated_each_user_turn": true,
+          "test_fields_read_for_isolation": [
+            "scan_id"
+          ],
+          "test_scene_overlap": false,
+          "turns": 8,
+          "unsupervised_observation_turns": 0
+        }
+      },
+      "component": "official_ost_train_multiturn_scene",
+      "messages": [
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259901.664.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259903.646.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259905.645.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259907.645.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 1 turn, these are the 4 images you took in chronological order. The question for this turn is: Remember, have you seen any bench(s) so far?  To answer this question, you need to combine image/coordinate information from past turns. Please choose the answer from ['Yes', 'No'] based on history information. Only return your answer as a str type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "No",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259909.644.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259911.643.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259913.642.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259915.658.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 2 turn, these are the 4 images you took in chronological order. The question for this turn is: In which turn did you see both \"the loft bed with the vibrant purple bedding\" and \"the shelf\" simultaneously?  To answer this question, you need to combine image/coordinate information from past turns. Please provide a numerical value as the result based on history information.The information I provided is sufficient for you to infer the value; do not refuse to answer! Only return your answer as a float/int type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "2",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259917.657.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259919.656.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259921.655.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259923.655.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 3 turn, these are the 4 images you took in chronological order. The question for this turn is: Using your orientation at the end of turn 2 as a reference, by how many degrees has your current orientation rotated clockwise relative to that previous orientation? To answer this question, you need to combine image/coordinate information from past turns. Please provide a numerical value as the result based on history information.The information I provided is sufficient for you to infer the value; do not refuse to answer! Only return your answer as a float/int type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "152.64",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259925.654.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259927.653.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259929.652.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259931.651.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 4 turn, these are the 4 images you took in chronological order. The question for this turn is: Compared to your position at the end of the 1 turn, are you now closer or farther away from \"the large rectangular window with the white frame\"? To answer this question, you need to combine image/coordinate information from past turns. Please choose the answer from ['Closer', 'Farther'] based on history information. Only return your answer as a str type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Closer",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259933.651.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259935.650.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259937.649.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259939.648.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 5 turn, these are the 4 images you took in chronological order. The question for this turn is: By the end of the 3 turn, were you getting closer to or farther away from these two objects: X: \"the large rectangular window with the white frame\", Y: \"the loft bed with the vibrant purple bedding\" ? To answer this question, you need to combine image/coordinate information from past turns. Please choose the answer from ['closer to both X and Y', 'farther away from both X and Y', 'closer to X and farther away from Y', 'closer to Y and farther away from X'] based on history information. Only return your answer as a str type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "closer to X and farther away from Y",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259941.647.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259943.647.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259945.646.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259947.645.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 6 turn, these are the 4 images you took in chronological order. The question for this turn is: How far is your current position from where you were at the end of the turn 5? (in meters) To answer this question, you need to combine image/coordinate information from past turns. Please provide a numerical value as the result based on history information.The information I provided is sufficient for you to infer the value; do not refuse to answer! Only return your answer as a float/int type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "1.39",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259949.644.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259951.643.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259953.642.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259955.658.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 7 turn, these are the 4 images you took in chronological order. The question for this turn is: Assuming the direction you are facing at the end of the turn 2 is forward, did you move a certain distance left or right from that position? To answer this question, you need to combine image/coordinate information from past turns. Please choose the answer from ['Left', 'Right'] based on history information. Only return your answer as a str type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Left",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "Assume you are currently exploring a room where all objects are stationary. Over time, you change your position and orientation within the room and take images.\nNow, I will engage you in a multi-turn dialogue (a total of 8 turns). In each turn, I will provide you with 4 images taken from the beginning to the end of that turn, \nPlease answer my questions based on your state(position/orientation) at the end (last image) of each turn.",
+              "type": "text"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259957.658.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259959.657.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259961.656.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": "<ARCHIVE_ROOT>/worldide_protected_native_stage_20261008/mirror<ARCHIVE_ROOT>/results/iclr_spatial/external/ost_train_v1/img_train/Training_47332152/Training_47332152_0_47332152_259963.655.png",
+              "image_role": null,
+              "option_label": null,
+              "text": null,
+              "type": "image"
+            },
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "For the 8 turn, these are the 4 images you took in chronological order. The question for this turn is: Using your orientation at the end of turn 5 as a reference, by how many degrees has your current orientation rotated counterclockwise relative to that previous orientation? To answer this question, you need to combine image/coordinate information from past turns. Please provide a numerical value as the result based on history information.The information I provided is sufficient for you to infer the value; do not refuse to answer! Only return your answer as a float/int type. ",
+              "type": "text"
+            }
+          ],
+          "role": "user"
+        },
+        {
+          "content": [
+            {
+              "image": null,
+              "image_role": null,
+              "option_label": null,
+              "text": "72.83",
+              "type": "text"
+            }
+          ],
+          "role": "assistant"
+        }
+      ],
+      "num_images": 32,
+      "num_turns": 8,
+      "semantic_source_sha256": NaN,
+      "source_group_sha256": "0151513e8bc0c56b6fed3f737f680cfac68c9e472906ac0a0ed0c1f1d0801907",
+      "source_uid": "Training_47332152",
+      "target_contract": "causal_multiturn_mixed_spatial_answer",
+      "uid": "ost-train-scene-0151513e8bc0c56b6fed3f737f680cfa",
+      "workfirst_family": "OST",
+      "worldide_family": "chronoreplay_native"
+    }
+  },
+  "format": "arr_spatial.worldide_supervision_examples.v1",
+  "source_rows": 45472
+}

@@ -1,0 +1,244 @@
+{
+  "arms": {
+    "joint": {
+      "arm": "joint",
+      "by_operator": {
+        "bearing": {
+          "correct_source_accuracy_percent": 17.785467128027683,
+          "deranged_state_accuracy_percent": 12.249134948096886,
+          "gap_points": 5.536332179930796,
+          "queries": 1445
+        },
+        "between_distance": {
+          "correct_source_accuracy_percent": 18.26388888888889,
+          "deranged_state_accuracy_percent": 15.555555555555555,
+          "gap_points": 2.7083333333333335,
+          "queries": 1440
+        },
+        "currently_visible": {
+          "correct_source_accuracy_percent": 82.83737024221453,
+          "deranged_state_accuracy_percent": 77.2318339100346,
+          "gap_points": 5.6055363321799305,
+          "queries": 1445
+        },
+        "distance": {
+          "correct_source_accuracy_percent": 24.08304498269896,
+          "deranged_state_accuracy_percent": 18.961937716262973,
+          "gap_points": 5.1211072664359865,
+          "queries": 1445
+        },
+        "first_seen_turn": {
+          "correct_source_accuracy_percent": 78.20069204152249,
+          "deranged_state_accuracy_percent": 72.94117647058823,
+          "gap_points": 5.259515570934256,
+          "queries": 1445
+        },
+        "last_seen_turn": {
+          "correct_source_accuracy_percent": 65.25951557093425,
+          "deranged_state_accuracy_percent": 57.50865051903114,
+          "gap_points": 7.750865051903114,
+          "queries": 1445
+        },
+        "left_of": {
+          "correct_source_accuracy_percent": 55.41666666666667,
+          "deranged_state_accuracy_percent": 49.09722222222222,
+          "gap_points": 6.319444444444445,
+          "queries": 1440
+        },
+        "nearer_to_camera": {
+          "correct_source_accuracy_percent": 56.73611111111111,
+          "deranged_state_accuracy_percent": 51.59722222222223,
+          "gap_points": 5.138888888888888,
+          "queries": 1440
+        },
+        "signed_sector": {
+          "correct_source_accuracy_percent": 46.71280276816609,
+          "deranged_state_accuracy_percent": 35.57093425605537,
+          "gap_points": 11.141868512110726,
+          "queries": 1445
+        },
+        "within_distance": {
+          "correct_source_accuracy_percent": 86.08996539792388,
+          "deranged_state_accuracy_percent": 82.42214532871972,
+          "gap_points": 3.667820069204152,
+          "queries": 1445
+        }
+      },
+      "checkpoint_marker_sha256": "b176a071f68be04130bf41db4dc55d85e137eff87068c66dbefda0792de952dd",
+      "claim_boundary": "Matched auxiliary source substitution on taskblind-v3; native reader is separate.",
+      "correct_source_accuracy_percent": 53.14859715968133,
+      "deranged_state_accuracy_percent": 47.32248008313128,
+      "derangement": "same turn; different validation physical video; deterministic SHA-256 donor",
+      "format": "arr_spatial.taskblind_probe_derangement.v1",
+      "gap_points": 5.826117076550052,
+      "physical_videos": 130,
+      "queries": 14435,
+      "source_cluster_gap_ci95_points": [
+        4.624934437616852,
+        7.163732844424178
+      ],
+      "status": "complete"
+    },
+    "official_base": {
+      "arm": "official_base",
+      "by_operator": {
+        "bearing": {
+          "correct_source_accuracy_percent": 17.231833910034602,
+          "deranged_state_accuracy_percent": 12.110726643598616,
+          "gap_points": 5.1211072664359865,
+          "queries": 1445
+        },
+        "between_distance": {
+          "correct_source_accuracy_percent": 18.26388888888889,
+          "deranged_state_accuracy_percent": 18.26388888888889,
+          "gap_points": 0.0,
+          "queries": 1440
+        },
+        "currently_visible": {
+          "correct_source_accuracy_percent": 82.14532871972318,
+          "deranged_state_accuracy_percent": 79.72318339100346,
+          "gap_points": 2.422145328719723,
+          "queries": 1445
+        },
+        "distance": {
+          "correct_source_accuracy_percent": 23.94463667820069,
+          "deranged_state_accuracy_percent": 21.314878892733564,
+          "gap_points": 2.629757785467128,
+          "queries": 1445
+        },
+        "first_seen_turn": {
+          "correct_source_accuracy_percent": 81.24567474048443,
+          "deranged_state_accuracy_percent": 75.91695501730104,
+          "gap_points": 5.328719723183391,
+          "queries": 1445
+        },
+        "last_seen_turn": {
+          "correct_source_accuracy_percent": 63.18339100346021,
+          "deranged_state_accuracy_percent": 57.30103806228374,
+          "gap_points": 5.88235294117647,
+          "queries": 1445
+        },
+        "left_of": {
+          "correct_source_accuracy_percent": 55.41666666666667,
+          "deranged_state_accuracy_percent": 49.65277777777778,
+          "gap_points": 5.763888888888889,
+          "queries": 1440
+        },
+        "nearer_to_camera": {
+          "correct_source_accuracy_percent": 55.13888888888889,
+          "deranged_state_accuracy_percent": 47.91666666666667,
+          "gap_points": 7.222222222222221,
+          "queries": 1440
+        },
+        "signed_sector": {
+          "correct_source_accuracy_percent": 43.46020761245675,
+          "deranged_state_accuracy_percent": 35.6401384083045,
+          "gap_points": 7.82006920415225,
+          "queries": 1445
+        },
+        "within_distance": {
+          "correct_source_accuracy_percent": 86.22837370242215,
+          "deranged_state_accuracy_percent": 82.42214532871972,
+          "gap_points": 3.8062283737024223,
+          "queries": 1445
+        }
+      },
+      "checkpoint_marker_sha256": "d6064580066144d371bfe37a1f22e28e03df68a63aca767f6c7a1edf39a3d3e3",
+      "claim_boundary": "Matched auxiliary source substitution on taskblind-v3; native reader is separate.",
+      "correct_source_accuracy_percent": 52.635954277797026,
+      "deranged_state_accuracy_percent": 48.03602355386214,
+      "derangement": "same turn; different validation physical video; deterministic SHA-256 donor",
+      "format": "arr_spatial.taskblind_probe_derangement.v1",
+      "gap_points": 4.599930723934881,
+      "physical_videos": 130,
+      "queries": 14435,
+      "source_cluster_gap_ci95_points": [
+        3.464804640753094,
+        6.243760742950583
+      ],
+      "status": "complete"
+    },
+    "worldide": {
+      "arm": "worldide",
+      "by_operator": {
+        "bearing": {
+          "correct_source_accuracy_percent": 18.269896193771626,
+          "deranged_state_accuracy_percent": 11.626297577854672,
+          "gap_points": 6.6435986159169556,
+          "queries": 1445
+        },
+        "between_distance": {
+          "correct_source_accuracy_percent": 20.76388888888889,
+          "deranged_state_accuracy_percent": 15.76388888888889,
+          "gap_points": 5.0,
+          "queries": 1440
+        },
+        "currently_visible": {
+          "correct_source_accuracy_percent": 82.56055363321799,
+          "deranged_state_accuracy_percent": 78.75432525951557,
+          "gap_points": 3.8062283737024223,
+          "queries": 1445
+        },
+        "distance": {
+          "correct_source_accuracy_percent": 25.19031141868512,
+          "deranged_state_accuracy_percent": 21.176470588235293,
+          "gap_points": 4.013840830449826,
+          "queries": 1445
+        },
+        "first_seen_turn": {
+          "correct_source_accuracy_percent": 77.85467128027682,
+          "deranged_state_accuracy_percent": 74.11764705882354,
+          "gap_points": 3.7370242214532867,
+          "queries": 1445
+        },
+        "last_seen_turn": {
+          "correct_source_accuracy_percent": 65.9515570934256,
+          "deranged_state_accuracy_percent": 57.09342560553633,
+          "gap_points": 8.858131487889272,
+          "queries": 1445
+        },
+        "left_of": {
+          "correct_source_accuracy_percent": 53.95833333333333,
+          "deranged_state_accuracy_percent": 50.138888888888886,
+          "gap_points": 3.8194444444444446,
+          "queries": 1440
+        },
+        "nearer_to_camera": {
+          "correct_source_accuracy_percent": 56.80555555555556,
+          "deranged_state_accuracy_percent": 52.43055555555556,
+          "gap_points": 4.375,
+          "queries": 1440
+        },
+        "signed_sector": {
+          "correct_source_accuracy_percent": 49.06574394463668,
+          "deranged_state_accuracy_percent": 34.39446366782007,
+          "gap_points": 14.671280276816608,
+          "queries": 1445
+        },
+        "within_distance": {
+          "correct_source_accuracy_percent": 86.50519031141869,
+          "deranged_state_accuracy_percent": 83.32179930795847,
+          "gap_points": 3.183391003460208,
+          "queries": 1445
+        }
+      },
+      "checkpoint_marker_sha256": "0f1e054316cdbada3e1959e36c354cd03a08ed0ddddda53a2ee42792dc93c8a4",
+      "claim_boundary": "Matched auxiliary source substitution on taskblind-v3; native reader is separate.",
+      "correct_source_accuracy_percent": 53.70280568063735,
+      "deranged_state_accuracy_percent": 47.89054381711119,
+      "derangement": "same turn; different validation physical video; deterministic SHA-256 donor",
+      "format": "arr_spatial.taskblind_probe_derangement.v1",
+      "gap_points": 5.812261863526151,
+      "physical_videos": 130,
+      "queries": 14435,
+      "source_cluster_gap_ci95_points": [
+        4.579470323449502,
+        7.3019890229065725
+      ],
+      "status": "complete"
+    }
+  },
+  "format": "arr_spatial.taskblind_derangement_summary.v1",
+  "interpretation": "All three matched probes depend on the correct physical-video state. WorldIDE and Joint have similar source gaps; the intervention does not isolate an incremental family-weighting effect.",
+  "status": "complete"
+}

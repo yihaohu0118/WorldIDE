@@ -1,0 +1,21 @@
+# GCP environment: Python 3.11.15; PyTorch 2.8.0+cu126 (CUDA 12.6 build).
+# Reproduction dependency specification; use a CUDA-compatible PyTorch build.
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.57.3
+accelerate==1.14.0
+deepspeed==0.19.2
+flash-attn==2.8.3
+qwen-vl-utils==0.0.14
+safetensors==0.8.0
+sentencepiece==0.2.2
+numpy==2.2.6
+Pillow==12.2.0
+pandas==3.0.3
+pyarrow==25.0.0
+opencv-python-headless==5.0.0.93
+av==18.0.0
+decord==0.6.0
+huggingface-hub==0.36.2
+protobuf==5.29.5
+google-crc32c==1.7.1

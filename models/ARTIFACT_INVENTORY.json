@@ -1,0 +1,100 @@
+{
+  "format": "worldide.model_inventory.v1",
+  "paper": "arXiv:2611.41228",
+  "base_model": {
+    "id": "Qwen/Qwen3-VL-8B-Instruct",
+    "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+    "weight_index_sha256": "520b2e05079402e9468a8701d03d1154d14b2599593afb6effa7fb60c1bff070",
+    "tokenizer_sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+    "scores": {"ost": 50.78, "ucs": 45.24, "sis": 65.09, "mean": 53.70}
+  },
+  "checkpoints": [
+    {
+      "name": "WorldIDE (Main)",
+      "arm": "protected_native_mass",
+      "training_rows": 45472,
+      "family_loss_mass": {"categorical": "1/12", "metric": "1/3", "trajectory": "1/3", "observer_motion": "1/4"},
+      "marker_sha256": "0f1e054316cdbada3e1959e36c354cd03a08ed0ddddda53a2ee42792dc93c8a4",
+      "scores": {"ost": 64.55, "ucs": 58.39, "sis": 77.90, "mean": 66.95},
+      "public_hf_status": "private_hf_repo_verified",
+      "public_hf_url": "https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B",
+      "weight_bytes": 17534339488,
+      "shard_sha256": {
+        "model-00001-of-00004.safetensors": "b165f55181ac16364e343ab2d634b460dd394a1a00fcff67b6240a18788d1b15",
+        "model-00002-of-00004.safetensors": "134387faca8bb91ef8b851831c245d7715524527c2de6ac91d184d8e68b64632",
+        "model-00003-of-00004.safetensors": "5205e377f70e9cc1912327dcfd4e8de93810251905923ccf96cbe23a9d47d48d",
+        "model-00004-of-00004.safetensors": "94189b6788f72ef2b3d99841acdc643742eae876abe9a41ecff371ae7a3bc5d3"
+      }
+    },
+    {
+      "name": "Joint Control",
+      "arm": "chrono_source35",
+      "training_rows": 45472,
+      "family_loss_mass": {"categorical": "13/60", "metric": "13/60", "trajectory": "13/60", "observer_motion": "7/20"},
+      "marker_sha256": "b176a071f68be04130bf41db4dc55d85e137eff87068c66dbefda0792de952dd",
+      "scores": {"ost": 64.10, "ucs": 58.71, "sis": 77.76, "mean": 66.86},
+      "public_hf_status": "public_hf_bucket_verified",
+      "public_hf_url": "https://huggingface.co/buckets/HU22333/arr-spatial-dev2-archive",
+      "bucket_prefix": "models/worldide_chrono_sis_mass35_20261007/final_model",
+      "weight_bytes": 17534339488,
+      "shard_sha256": {
+        "model-00001-of-00004.safetensors": "d9f36b3662d52317ef5062d12b9be8e3914e6bb2fb8424da098ee37495b4cff7",
+        "model-00002-of-00004.safetensors": "bb0954fa7f5ac8bd2f1ca0762a467eb889e1abe7e98489bf75c06043b4f93782",
+        "model-00003-of-00004.safetensors": "0a8c70cc10ace374340c6864bee6dda3d6f3d15845e8fdbd93addf1399ea3bfd",
+        "model-00004-of-00004.safetensors": "d716ef740a3da46b1c2755581f44ff3c21c1e6f804fb71ddf3c2abbdb08e2b8f"
+      }
+    },
+    {
+      "name": "Ablation: w/o categorical",
+      "arm": "without_categorical",
+      "training_rows": 14837,
+      "marker_sha256": "98276b50c99da3f142deebcb66a01249ad8788b0d32bd4406f3caeae55031e13",
+      "scores": {"ost": 66.60, "ucs": 53.91, "sis": 77.35, "mean": 65.95},
+      "public_hf_status": "public_hf_bucket_verified",
+      "public_hf_url": "https://huggingface.co/buckets/HU22333/arr-spatial-dev2-archive",
+      "bucket_prefix": "models/worldide_ablation_without_categorical_seed509_steps1421_20261008/final_model",
+      "weight_bytes": 17534339488,
+      "shard_sha256": {
+        "model-00001-of-00004.safetensors": "0bfc298207e60bc07d0ff3fcf7ba86686912fc50e776ed63c0e5ca08074f081a",
+        "model-00002-of-00004.safetensors": "3d01a8ac6b56d562a7a280eaaebb1a049a85b2979c0ea474b61da53cae0512cc",
+        "model-00003-of-00004.safetensors": "e6f39f5dd6687bbcaa9ec5004af17d349f9845e87f94cfc8f9e6a37629556701",
+        "model-00004-of-00004.safetensors": "f87e3f621fcb361b7587c87a643940fb4461d4af8f51df413b67d6e37dbc6d86"
+      }
+    },
+    {
+      "name": "Ablation: w/o observer motion",
+      "arm": "without_observer_motion",
+      "training_rows": 39561,
+      "marker_sha256": "516f96c57fd3ee3eedcefca730719c079584974ffd98371fcb662140ec8d2505",
+      "scores": {"ost": 65.12, "ucs": 52.67, "sis": 66.66, "mean": 61.49},
+      "public_hf_status": "public_hf_bucket_verified",
+      "public_hf_url": "https://huggingface.co/buckets/HU22333/arr-spatial-dev2-archive",
+      "bucket_prefix": "models/worldide_ablation_without_observer_motion_seed509_steps1421_20261008_retry1/final_model",
+      "weight_bytes": 17534339488,
+      "shard_sha256": {
+        "model-00001-of-00004.safetensors": "5225ac26f351eca120511e6db4e865dcb677baa861086683b316b255137b3004",
+        "model-00002-of-00004.safetensors": "672931c990f9327414a7fd2eae1749ba8fa9da73fc8e47d483920a0667916103",
+        "model-00003-of-00004.safetensors": "28d410bc9c7ba64f1bab308bd67d6c607a3fc0d372eaeb883be210a67c0b26d1",
+        "model-00004-of-00004.safetensors": "1b8f9ee95c6f66d9f20561302172b648014e423f291ec21b1a51dc4ec7202e0d"
+      }
+    },
+    {
+      "name": "Ablation: w/o trajectory",
+      "arm": "without_trajectory",
+      "training_rows": 39091,
+      "marker_sha256": "c2ddaa545dded02a9f66db4bc6e36ccb49ce267eff77d175cdec9814b834f0d8",
+      "scores": {"ost": 51.78, "ucs": 58.37, "sis": 76.57, "mean": 62.24},
+      "public_hf_status": "reproducible_via_build_worldide_family_ablation_and_sft",
+      "public_hf_url": null
+    },
+    {
+      "name": "Ablation: w/o metric",
+      "arm": "without_metric",
+      "training_rows": 42927,
+      "marker_sha256": null,
+      "scores": {"ost": 63.80, "ucs": 57.70, "sis": 77.40, "mean": 66.30},
+      "public_hf_status": "reproducible_via_build_worldide_family_ablation_and_sft",
+      "public_hf_url": null
+    }
+  ]
+}

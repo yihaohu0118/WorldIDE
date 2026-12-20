@@ -1,0 +1,66 @@
+{
+  "covered_components": [
+    "long_context_direct_answer",
+    "pure_vlm_main_evidence_context",
+    "pure_vlm_main_evidence_dense",
+    "source_gt_uniform_causal_direct_answer"
+  ],
+  "covered_relation_family": "categorical",
+  "covered_rows": 30635,
+  "format": "worldide.synth_floorplan_media_shards.v1",
+  "missing_files": 0,
+  "paper": "arXiv:2611.41228",
+  "prefix_file_counts": {
+    "media/categorical/context_diluted_16k/": 191304,
+    "media/categorical/orbit_expansion_4k/": 193992,
+    "media/categorical/source_grounded_8k/": 192416,
+    "media/categorical/uniform_causal/": 130265
+  },
+  "privacy_audit": {
+    "private_paths_in_tar_headers": 0,
+    "uid_gid_normalized": true
+  },
+  "redistributable_publicly": true,
+  "shards": [
+    {
+      "files": 142008,
+      "path": "media_shards/synth_floorplan_000.tar",
+      "raw_image_bytes": 973896042,
+      "sha256": "7c2fcd9fe5df27b8483444613188af10509077a4795c92d255b252787763a525",
+      "tar_bytes": 1228472320
+    },
+    {
+      "files": 141203,
+      "path": "media_shards/synth_floorplan_001.tar",
+      "raw_image_bytes": 968587286,
+      "sha256": "5213970610a1c090e177574ba493699da9c933dcbb9a27c4943cf419dab63bb9",
+      "tar_bytes": 1221683200
+    },
+    {
+      "files": 142131,
+      "path": "media_shards/synth_floorplan_002.tar",
+      "raw_image_bytes": 975084684,
+      "sha256": "9bf75dc75fb70bc9910b2eb9d33c576819a01ed35596aba07a6f2f1b62705459",
+      "tar_bytes": 1229895680
+    },
+    {
+      "files": 140930,
+      "path": "media_shards/synth_floorplan_003.tar",
+      "raw_image_bytes": 967190705,
+      "sha256": "6597ea5d66da795a574faa3f54358f181dfb3f766008ee4cee4521d154d82eff",
+      "tar_bytes": 1219880960
+    },
+    {
+      "files": 141705,
+      "path": "media_shards/synth_floorplan_004.tar",
+      "raw_image_bytes": 971720715,
+      "sha256": "368d53762f56ad88da93cff37fd55c738c0ea8b735c9e106e30a83b6bebc4c90",
+      "tar_bytes": 1225820160
+    }
+  ],
+  "source_dataset": "synth_floorplan (self-generated procedural 3x3-room floorplan video-QA corpus)",
+  "third_party_media_included": false,
+  "total_raw_image_bytes": 4856479432,
+  "total_tar_bytes": 6125752320,
+  "total_unique_files": 707977
+}

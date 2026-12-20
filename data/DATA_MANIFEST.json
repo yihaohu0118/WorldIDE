@@ -1,0 +1,63 @@
+{
+  "component_counts": {
+    "long_context_direct_answer": 9000,
+    "official_ost_train_multiturn_scene": 6381,
+    "pure_vlm_main_evidence_context": 9000,
+    "pure_vlm_main_evidence_dense": 9000,
+    "sis_author_mc": 3911,
+    "sis_author_motion_intention": 2000,
+    "source_corrected_camera_geometry_camera_displacement": 800,
+    "source_corrected_camera_geometry_camera_obj_abs_dist": 800,
+    "source_gt_uniform_causal_direct_answer": 3635,
+    "source_verified_arkit_pose_numeric_camera_rotation": 945
+  },
+  "family_counts": {
+    "categorical": 30635,
+    "metric": 2545,
+    "observer_motion": 5911,
+    "trajectory": 6381
+  },
+  "format": "worldide.release_annotations.v1",
+  "frozen_paper_train_parquet_sha256": "d675587d574cfda6d1f7dc34c695b761f3e90d276b89de0b1b01e3b513cfe511",
+  "joint_loss_mass_fraction": {
+    "categorical": 0.21666666666666662,
+    "metric": 0.21666666666666662,
+    "observer_motion": 0.35000000000000014,
+    "trajectory": 0.21666666666666667
+  },
+  "paired_loss_weights": {
+    "bytes": 836851,
+    "file": "joint_loss_weights.parquet",
+    "sha256": "3289214a71a3b96b09a9a680fab6ffbb434e26634bcc40aa98504f50c796465c"
+  },
+  "paper": "arXiv:2611.41228",
+  "portable_media_roots": [
+    "media/categorical/context_diluted_16k/",
+    "media/categorical/orbit_expansion_4k/",
+    "media/categorical/source_grounded_8k/",
+    "media/categorical/uniform_causal/",
+    "media/metric/arkit_pose_rotation/",
+    "media/metric/scannet_geometry/",
+    "media/observer_motion/sis_train_images/",
+    "media/trajectory/ost_official_train/"
+  ],
+  "portable_worldide_annotations": {
+    "bytes": 12398061,
+    "file": "worldide_train_annotations.parquet",
+    "sha256": "ab7dd5ea8aa89c56122ed4f056f63b62bc0128eecff136d2fdb6a90f70000409"
+  },
+  "privacy_audit": {
+    "benchmark_test_labels_included": false,
+    "private_paths_remaining": 0
+  },
+  "rows": 45472,
+  "source_staging_parquet_sha256": "9781bf84334182596ee5ad5fb7091fb7ca0d5ba48dfac5a92fccd84dd2fe8ca0",
+  "total_image_references": 1481731,
+  "uid_set_sha256": "3aa431b0bf4d6fe00c437bdb22f641ef00a209a1ee6922f33342e368143962e7",
+  "worldide_loss_mass_fraction": {
+    "categorical": 0.0833333333333333,
+    "metric": 0.3333333333333333,
+    "observer_motion": 0.25,
+    "trajectory": 0.33333333333333337
+  }
+}
