@@ -8,7 +8,7 @@ Yihao Hu<sup>1,2,*</sup>, Pan Wang<sup>1,3,*</sup>, Yitong Lin<sup>1,*</sup>, Xi
 <sup>1</sup>Ant International · <sup>2</sup>Westlake University · <sup>3</sup>University of Science and Technology of China  
 *Equal contribution. †Corresponding authors.*
 
-[**Project Homepage**](https://yihaohu0118.github.io/WorldIDE/) · [**Paper (arXiv:2611.41228)**](https://arxiv.org/abs/2611.41228) · [**Model (`WorldIDE-8B`)**](https://huggingface.co/mis2/WorldIDE-8B) · [**Dataset (`WorldIDE-Annotations`)**](https://huggingface.co/datasets/mis2/WorldIDE-Annotations) · [**Code**](https://github.com/yihaohu0118/WorldIDE)
+[**Project Homepage**](https://yihaohu0118.github.io/WorldIDE/) · [**Paper (arXiv:2611.41228)**](https://arxiv.org/abs/2611.41228) · [**Hugging Face Collection**](https://huggingface.co/collections/mis2/worldide-6b279b730f70562767f04de7) · [**Model (`WorldIDE-8B`)**](https://huggingface.co/mis2/WorldIDE-8B) · [**Dataset (`WorldIDE-Annotations`)**](https://huggingface.co/datasets/mis2/WorldIDE-Annotations) · [**Code**](https://github.com/yihaohu0118/WorldIDE)
 
 [Overview](#overview) · [Quick start](#quick-start) · [Data](docs/data.md) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [Citation](#citation)
 
@@ -119,6 +119,7 @@ For full dataset materialization, SFT training, and benchmark/diagnostic reprodu
 
 | Resource | Access |
 |---|---|
+| Hugging Face collection | [`mis2/WorldIDE`](https://huggingface.co/collections/mis2/worldide-6b279b730f70562767f04de7) (unified hub for paper, 8B model, and dataset) |
 | Main fine-tuned checkpoint | [`mis2/WorldIDE-8B`](https://huggingface.co/mis2/WorldIDE-8B) (4-shard BF16, 17.55 GB; [Model Card](models/MODEL_CARD.md)) |
 | Annotations, synth media & diagnostics | [`mis2/WorldIDE-Annotations`](https://huggingface.co/datasets/mis2/WorldIDE-Annotations) (45,472 rows, 707,977 self-generated images, 14,837 third-party mappings, Table 6/8 inputs; [Data Card](data/README.md)) |
 | Archived control & ablation checkpoints | [`HU22333/arr-spatial-dev2-archive`](https://huggingface.co/buckets/HU22333/arr-spatial-dev2-archive) (`chrono_source35`, `w/o categorical`, `w/o observer motion`; SHA-256 inventory in [`models/ARTIFACT_INVENTORY.json`](models/ARTIFACT_INVENTORY.json)) |
