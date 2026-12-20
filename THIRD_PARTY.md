@@ -23,6 +23,7 @@ WorldIDE's `14,837` third-party training rows (`302,279` unique images) are mapp
 - **UCS-Bench** — [cocowy1/UCS-Bench](https://github.com/cocowy1/UCS-Bench) & [cocowy1/UCS-Bench (HF)](https://huggingface.co/datasets/cocowy1/UCS-Bench).
 - **SIS-Bench** — [IntelliSensing/Self-in-Space](https://github.com/IntelliSensing/Self-in-Space) & [choucsan/SIS-Bench](https://huggingface.co/datasets/choucsan/SIS-Bench). Official SIS frame preparation and scoring invoke a user-supplied local checkout of `Self-in-Space`.
 
-## Documentation structure
+## Documentation structure & typography
 
-The modular documentation layout (`docs/installation.md`, `docs/data.md`, `docs/training.md`, `docs/evaluation.md`, `docs/validation.md`) follows the clean separation established in [ChronoReplay](https://github.com/yihaohu0118/ChronoReplay) and [OneStreamer](https://github.com/MCG-NJU/OneStreamer).
+- The modular documentation layout (`docs/installation.md`, `docs/data.md`, `docs/training.md`, `docs/evaluation.md`, `docs/validation.md`, `docs/homepage.md`) and static project page architecture follow [ChronoReplay](https://github.com/yihaohu0118/ChronoReplay) and [OneStreamer](https://github.com/MCG-NJU/OneStreamer).
+- Self-hosted web fonts in `site/assets/fonts/` (`Manrope` and `Space Grotesk`) are distributed under the SIL Open Font License 1.1 (see [`manrope-OFL.txt`](site/assets/fonts/manrope-OFL.txt) and [`space-grotesk-OFL.txt`](site/assets/fonts/space-grotesk-OFL.txt)).

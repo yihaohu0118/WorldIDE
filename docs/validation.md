@@ -28,7 +28,7 @@ python scripts/release/verify_release_integrity.py --require-data
 - **Headline receipt alignment:** `receipts/main_benchmarks/worldide_primary_20261008.json` verified against `arXiv:2611.41228` (`OST 64.55`, `UCS 58.39`, `SIS 77.90`, `Mean 66.95`).
 - **Documentation links:** `0` broken relative Markdown links across all repository documents.
 - **Privacy & credential hygiene:** `0` private filesystem paths, tokens, or internal host references across all scanned text files.
-- **Continuous integration:** [`.github/workflows/cpu-tests.yml`](../.github/workflows/cpu-tests.yml) executes `unittest` and `verify_release_integrity.py` on every push and pull request under Python 3.11.
+- **Continuous integration & Pages:** [`.github/workflows/cpu-tests.yml`](../.github/workflows/cpu-tests.yml) executes `unittest` and `verify_release_integrity.py` on every push and pull request under Python 3.11; [`.github/workflows/pages.yml`](../.github/workflows/pages.yml) publishes the static project homepage in [`site/`](homepage.md) to GitHub Pages.
 
 ## Scope note on GPU runtime acceptance
 

@@ -8,7 +8,7 @@ Yihao Hu<sup>1,2,*</sup>, Pan Wang<sup>1,3,*</sup>, Yitong Lin<sup>1,*</sup>, Xi
 <sup>1</sup>Ant International · <sup>2</sup>Westlake University · <sup>3</sup>University of Science and Technology of China  
 *Equal contribution. †Corresponding authors.*
 
-[**Paper (arXiv:2611.41228)**](https://arxiv.org/abs/2611.41228) · [**Model (`WorldIDE-Qwen3-VL-8B`)**](https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B) · [**Dataset (`WorldIDE-Annotations`)**](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations) · [**Code**](https://github.com/yihaohu0118/WorldIDE)
+[**Project Homepage**](https://yihaohu0118.github.io/WorldIDE/) · [**Paper (arXiv:2611.41228)**](https://arxiv.org/abs/2611.41228) · [**Model (`WorldIDE-Qwen3-VL-8B`)**](https://huggingface.co/yihsh/WorldIDE-Qwen3-VL-8B) · [**Dataset (`WorldIDE-Annotations`)**](https://huggingface.co/datasets/yihsh/WorldIDE-Annotations) · [**Code**](https://github.com/yihaohu0118/WorldIDE)
 
 [Overview](#overview) · [Quick start](#quick-start) · [Data](docs/data.md) · [Training](docs/training.md) · [Evaluation](docs/evaluation.md) · [Citation](#citation)
 
@@ -79,6 +79,7 @@ The numbers below are reported in [arXiv:2611.41228](https://arxiv.org/abs/2611.
 | OST / UCS / SIS & Table 7 | [Evaluation & diagnostics](docs/evaluation.md) | `worldide/run_ost_hf_eval.py`, `worldide/run_ucs_hf_eval.py`, `scripts/eval/run_sis_complete.py` |
 | Table 6 (PairAcc) & Table 8 (State Plane) | [Diagnostic inputs](data/diagnostics/README.md) | `scripts/eval/run_native_aliasing_eval.py`, `worldide/extract_release_state_features.py` |
 | Frozen receipts & audits | [Frozen receipts](receipts/README.md) | `receipts/`, [`data/audits/scene_overlap_summary.md`](data/audits/scene_overlap_summary.md) |
+| Project homepage | [Homepage guide](docs/homepage.md) | `site/`, [`.github/workflows/pages.yml`](.github/workflows/pages.yml) |
 | Release checks | [Release validation](docs/validation.md) | `scripts/release/verify_release_integrity.py` |
 
 Core library modules live in `worldide/`, `data_pipeline/`, and `synthesis/`; the exact frozen SFT trainer is pinned at `scripts/train_qwen3vl_sft.py` (SHA-256 `31eefd0f...`) with `configs/deepspeed_zero3_sft.json` (`f9b478eb...`).
